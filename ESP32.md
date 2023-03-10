@@ -15,7 +15,7 @@ void setup() {
 }
 
 void loop() {
- digitalWrite(LED_BUILTIN, HIGH);
+ digitalWrite(LED_BUILTIN, HIGH); <BR>
  delay(1000);
  digitalWrite(LED_BUILTIN, LOW);
  delay(1000);
