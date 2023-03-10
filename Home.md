@@ -23,3 +23,5 @@ void loop() {
 
 https://user-images.githubusercontent.com/108172586/224248205-fec0f049-50dd-48e8-903b-5ad9ca7b584a.mp4
 
+*처음 써보는 깃허브 글이라 보기 어렵거나 미숙할 수 있으니 양해 부탁드립니다...
+
