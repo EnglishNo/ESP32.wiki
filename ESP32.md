@@ -10,18 +10,20 @@ https://user-images.githubusercontent.com/108172586/224247797-78aa3339-2ea3-4d89
 
 int LED_BUILTIN = 2;
 
-void setup() {
- pinMode(LED_BUILTIN, OUTPUT);
+void setup() { <BR>
+ pinMode(LED_BUILTIN, OUTPUT); <BR>
 }
 
-void loop() {
+void loop() { <BR>
  digitalWrite(LED_BUILTIN, HIGH); <BR>
- delay(1000);
- digitalWrite(LED_BUILTIN, LOW);
- delay(1000);
+ delay(1000); <BR>
+ digitalWrite(LED_BUILTIN, LOW); <BR>
+ delay(1000); <BR>
 }
 
 https://user-images.githubusercontent.com/108172586/224248205-fec0f049-50dd-48e8-903b-5ad9ca7b584a.mp4
+
+<BR>
 
 *처음 써보는 깃허브 글이라 보기 어렵거나 미숙할 수 있으니 양해 부탁드립니다...
 
