@@ -2,6 +2,18 @@
 
 1. https://www.arduino.cc/en/software 사이트에 접속
 
+2.
+![Software _ Arduino 외 페이지 1개 - 개인 - Microsoft​ Edge 2023-03-17 오전 8_52_41](https://user-images.githubusercontent.com/108172586/225777697-337d44a1-7eec-405f-b095-549d39388288.png)
+컴퓨터 OS나 버전에 따라 네모 칸의 문장 클릭
+
+3.
+![Support the Arduino IDE _ Arduino 외 페이지 1개 - 개인 - Microsoft​ Edge 2023-03-17 오전 8_54_34](https://user-images.githubusercontent.com/108172586/225777761-be9335ff-99bf-4ff5-8f4e-ac7ba44372e3.png)
+그러면 이 페이지가 뜨는데, 이때 밑줄 친 것만 클릭
+
+4.설치 받은 것을 압축 해제하면 끝
+
+
+<H2 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H2>
 
 * 
 ![20230310_160359](https://user-images.githubusercontent.com/108172586/224247087-e2818273-e878-4c95-aa16-9f7155075c3d.jpg)
