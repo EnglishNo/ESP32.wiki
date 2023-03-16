@@ -8,7 +8,7 @@
 
 3.
 ![Support the Arduino IDE _ Arduino 외 페이지 1개 - 개인 - Microsoft​ Edge 2023-03-17 오전 8_54_34](https://user-images.githubusercontent.com/108172586/225777761-be9335ff-99bf-4ff5-8f4e-ac7ba44372e3.png)
-그러면 이 페이지가 뜨는데, 이때 밑줄 친 것만 클릭
+<BR> 그러면 이 페이지가 뜨는데, 이때 밑줄 친 것만 클릭
 
 4.설치 받은 것을 압축 해제하면 끝
 
