@@ -17,16 +17,17 @@
 
 <LI> <FONT size="5"> 아두이누 개발 환경 실행 </FONT>
 
-int LED_BUILTIN = 22; // 내부 LED는 2번에 할당되어 있음 <BR>
+int LED_BUILTIN = 22; // GPIO22에 시작하기 때문에 22로 작성 <BR>
 
 void setup() { <BR>
   pinMode(LED_BUILTIN, OUTPUT); // LED_BUILTIN을 출력모드로 설정 <BR>
 } <BR>
 
 void loop() { <BR>
-  digitalWrite(LED_BUILTIN, HIGH); // LED_BUILTIN(2번 Pin)에 5V 인가 <BR>
+  digitalWrite(LED_BUILTIN, HIGH); // LED_BUILTIN(22번 Pin)에 5V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
-  digitalWrite(LED_BUILTIN , LOW);// LED_BUILTIN(2번 Pin)에 0V 인가 <BR>
+  digitalWrite(LED_BUILTIN , LOW);// LED_BUILTIN(22번 Pin)에 0V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
-}
+} <BR>
+이런 식으로 아두이누 개발 환경에서 코드를 작성한다.
 
