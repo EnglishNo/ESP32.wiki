@@ -32,10 +32,7 @@ void loop() { <BR>
 이런 식으로 아두이누 개발 환경에서 코드를 작성한다. <BR> <BR>
 
 
-https://user-images.githubusercontent.com/108172586/225888371-164bf800-f565-483b-9b43-b7c2b8cde34f.mp4
-
-
-<BR>
+https://user-images.githubusercontent.com/108172586/225888371-164bf800-f565-483b-9b43-b7c2b8cde34f.mp4 <BR>
 (코드가 성공적으로 작동한 모습)
 
 
