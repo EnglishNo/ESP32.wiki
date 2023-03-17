@@ -2,3 +2,8 @@
 
 <UL>
 <LI> <FONT size="5"> ESP32를 사용한 전기회로 세팅 </FONT>
+![20230317_163657](https://user-images.githubusercontent.com/108172586/225883435-a5c793c9-5e08-4ff7-8091-830a80b5ecce.jpg) <BR>
+
+![rawingPicture_1679049021962](https://user-images.githubusercontent.com/108172586/225883515-b221d43d-5970-4c15-bd36-afeffa592b9a.png) <BR>
+(쉬운 이해를 위한 전기회로를 간단하게 표현한 그림이다.)
+
