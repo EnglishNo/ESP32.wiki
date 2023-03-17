@@ -28,6 +28,12 @@ void loop() { <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
   digitalWrite(LED_BUILTIN , LOW);// LED_BUILTIN(22번 Pin)에 0V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
-} <BR>
-이런 식으로 아두이누 개발 환경에서 코드를 작성한다.
+} <BR> <BR>
+이런 식으로 아두이누 개발 환경에서 코드를 작성한다. <BR> <BR>
+
+
+https://user-images.githubusercontent.com/108172586/225887765-abafdffb-121a-447c-b4a3-d07dfa32e632.mp4
+(코드가 성공적으로 작동한 모습)
+
+
 
