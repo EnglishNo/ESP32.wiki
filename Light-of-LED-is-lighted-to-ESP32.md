@@ -34,8 +34,11 @@ void loop() { <BR>
 
 https://user-images.githubusercontent.com/108172586/225888371-164bf800-f565-483b-9b43-b7c2b8cde34f.mp4
 
-
 <BR> (코드가 성공적으로 작동한 모습)
+
+<LI> <FONT size="6"> 성공적으로 외부의 LED 전등에 불이 켜지는 모습 </FONT> <BR>
+
+https://user-images.githubusercontent.com/108172586/225889007-869fd71b-9809-4b38-aada-96e89a573a62.mp4
 
 
 
