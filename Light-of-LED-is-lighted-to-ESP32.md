@@ -15,3 +15,18 @@
 ![rawingPicture_1679049021962](https://user-images.githubusercontent.com/108172586/225883515-b221d43d-5970-4c15-bd36-afeffa592b9a.png) <BR>
 (쉬운 이해를 위한 전기 회로를 간단하게 표현한 그림이다.)
 
+<LI> <FONT size="5"> 아두이누 개발 환경 실행 </FONT>
+
+int LED_BUILTIN = 22; // 내부 LED는 2번에 할당되어 있음 <BR>
+
+void setup() { <BR>
+  pinMode(LED_BUILTIN, OUTPUT); // LED_BUILTIN을 출력모드로 설정 <BR>
+} <BR>
+
+void loop() { <BR>
+  digitalWrite(LED_BUILTIN, HIGH); // LED_BUILTIN(2번 Pin)에 5V 인가 <BR>
+  delay(1000); // 1000ms 대기 (1초) <BR>
+  digitalWrite(LED_BUILTIN , LOW);// LED_BUILTIN(2번 Pin)에 0V 인가 <BR>
+  delay(1000); // 1000ms 대기 (1초) <BR>
+}
+
