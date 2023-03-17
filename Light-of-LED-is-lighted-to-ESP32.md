@@ -1,7 +1,7 @@
 <H2 ALIGN="center"> ESP32를 이용해 외부 LED전등 키기 </H2>
 
 <UL>
-<LI> <FONT size="6"> ESP32를 사용한 전기회로 세팅 </FONT> <BR>
+<LI> <FONT SIZE="6"> ESP32를 사용한 전기회로 세팅 </FONT> <BR>
  
 ![20230317_163657](https://user-images.githubusercontent.com/108172586/225884331-e3e753e6-e1ab-46b6-88ab-28b70dba53fb.jpg) <BR>
 1.GPIO22 옆에 저항 전선을 꽂는다.
