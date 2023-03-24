@@ -28,7 +28,7 @@ void setup() { <BR>
   // put your setup code here, to run once: <BR>
   pinMode(LED1, OUTPUT); // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
   pinMode(LED2, OUTPUT); LED2을 출력모드로 설정(GPIO22에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
-} <BR> <BR>
+} <BR>
 
 void loop() { <BR>
   // put your main code here, to run repeatedly: <BR>
