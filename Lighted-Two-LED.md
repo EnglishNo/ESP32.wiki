@@ -35,16 +35,16 @@ void setup() { <BR>
 
 void loop() { <BR>
   // ESP32에서 21번 Pin에 꽃힌 LED 전등이 켜졌다가 꺼지게 하도록 하는 코드 <BR>
-  digitalWrite(LED1, HIGH);
-  delay(1000);
-  digitalWrite(LED1, LOW);
-  delay(1000);
+  digitalWrite(LED1, HIGH); <BR>
+  delay(1000); <BR>
+  digitalWrite(LED1, LOW); <BR>
+  delay(1000); <BR>
 
   // ESP32에서 22번 Pin에 꽃힌 LED 전등이 켜졌다가 꺼지게 하도록 하는 코드 <BR>
-  digitalWrite(LED2, HIGH);
-  delay(1000);
-  digitalWrite(LED2, LOW);
-  delay(1000);
+  digitalWrite(LED2, HIGH); <BR>
+  delay(1000); <BR>
+  digitalWrite(LED2, LOW); <BR>
+  delay(1000); <BR>
 } <BR>
 
 -코드가 성공적으로 작동된 모습 <BR>
