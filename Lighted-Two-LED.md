@@ -29,6 +29,12 @@ void loop() { <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
 } <BR> <BR>
 
+-코드가 성공적으로 작동된 모습 <BR>
+
+
+https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601-b217-bed11cc200e2.mp4 <BR>
+
+
 <H2> 4주차 수업을 위해 알게 된 것 </H2>
 
 <OL Type="I">
