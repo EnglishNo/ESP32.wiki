@@ -40,7 +40,7 @@ void loop() { <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
   digitalWrite(LED2, LOW); // LED2(22번 Pin)에 0V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
-} <BR> <BR>
+} <BR>
 
 -코드가 성공적으로 작동된 모습 <BR>
 
