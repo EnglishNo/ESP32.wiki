@@ -27,6 +27,12 @@
 3.
 ![LED _ Arduino IDE 2 0 4 2023-03-24 오후 2_59_31](https://user-images.githubusercontent.com/108172586/227437841-a742a6f7-d234-4110-a645-89811d321a9f.png) <BR>
 
+4.
+![2023-03-24 (4)](https://user-images.githubusercontent.com/108172586/227441224-ef8b643a-2039-452b-bf39-ddc1a641d7be.png) <BR>
+
+그리고 상단에 있는 "Tools"탭에 마우스를 대 사진 속에 있는 형광펜으로 칠해진 데를 순서대로 마우스를 갖다 대 Board를 설정한다.
+
+
 
 그 후 맨 밑으로 내려가 해당 버튼을 클릭하고, <BR>
 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json <BR>
