@@ -2,6 +2,11 @@
 
 https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968-b04d-f92d22657cb0.mp4
 
+<BR>
+
+<font size="3"> 준비물 </font>
+<HR width="100">
+
 <H2> 간단한 ESP32 회로도 </H2>
 
 
