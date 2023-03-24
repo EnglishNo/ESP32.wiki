@@ -28,17 +28,16 @@ int LED1 = 21; // GPIO 21번에 연결된 전등 활성화를 위해 작성한 �
 int LED2 = 22; // GPIO 22번에 연결된 전등 활성화를 위해 작성한 변수 <BR> <BR>
 
 void setup() { <BR>
-  // put your setup code here, to run once: <BR>
   pinMode(LED1, OUTPUT); // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
   pinMode(LED2, OUTPUT); LED2을 출력모드로 설정(GPIO22에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
 } <BR>
 
 void loop() { <BR>
-  // put your main code here, to run repeatedly: <BR>
   digitalWrite(LED1, HIGH); // LED1(21번 Pin)에 5V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
   digitalWrite(LED1, LOW); // LED1(21번 Pin)에 0V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
+
   digitalWrite(LED2, HIGH); // LED2(22번 Pin)에 5V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
   digitalWrite(LED2, LOW); // LED2(22번 Pin)에 0V 인가 <BR>
