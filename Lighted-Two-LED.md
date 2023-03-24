@@ -13,6 +13,7 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 <LI> 저항 2개
 <LI> 전선 3개
 </OL>
+<HR width="200">
 
 <H2> 간단한 ESP32 회로도 </H2>
 
