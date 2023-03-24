@@ -14,6 +14,10 @@
 
 <H2 ALIGN="left"> ESP-32이 작동되도록 설정하기 </H2>
 
+1.
+![2023-03-24](https://user-images.githubusercontent.com/108172586/227435463-6e2178d2-0d48-4abb-8997-b54b62bf0051.png) <BR>
+
+해당 프로그램에 들어간다.
 
 
 <H2 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H2>
