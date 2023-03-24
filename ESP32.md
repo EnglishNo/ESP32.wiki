@@ -12,7 +12,8 @@
 
 4.설치 받은 것을 압축 해제하면 끝
 
-<HR align="left" width="150">
+<H2 ALIGN="left"> ESP-32이 작동되도록 설정하기 </H2>
+
 
 
 <H2 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H2>
