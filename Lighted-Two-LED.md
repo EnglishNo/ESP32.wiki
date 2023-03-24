@@ -17,6 +17,7 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 
 <H2> 간단한 ESP32 회로도 </H2>
 
+![마트 디바이스 회로도2_1679656068935](https://user-images.githubusercontent.com/108172586/227505873-5bf396f6-21e1-4e3a-b43a-29ff9f25ad4c.png) <BR>
 
 
 <H2> 두 개의 LED 전등 점멸을 위한 코드 </H2>
