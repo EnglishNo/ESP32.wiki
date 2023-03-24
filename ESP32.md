@@ -36,7 +36,7 @@ https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32
 
 그리고 상단에 있는 "Tools"탭에 마우스를 대 사진 속에 있는 형광펜으로 칠해진 데를 왼쪽에서 오른쪽 순으로 순서대로 마우스를 갖다 대 Board를 설정한다.
 
-5.마지막으로 ESP32하고 컴퓨터 사이를 선을 통해 연결시키면 끝인데 만약 Port에 변화가 생기지 않는다면, <BR>
+5.마지막으로 ESP32하고 컴퓨터 사이를 USB 케이블을 통해 연결시키면 끝인데 만약 Port에 변화가 생기지 않는다면, <BR>
 
 이 사이트에 들어가 자신의 버전에 맞는 드라이브를 설치한다. <BR>
 
