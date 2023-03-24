@@ -1,6 +1,6 @@
 <H2 ALIGN="center"> ESP32 핀 맵 </H2>
-![1679039428677](https://user-images.githubusercontent.com/108172586/227430460-29333761-a1e5-4c50-a1b6-6e0576029586.jpg)
 
+![1679039428677](https://user-images.githubusercontent.com/108172586/227430575-351046fe-38ce-4438-a87f-2983cee9ff75.jpg)
 
 
 <H2 ALIGN="center"> ESP32를 이용해 외부 LED전등 키기 </H2>
