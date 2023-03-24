@@ -19,12 +19,19 @@ void setup() { <BR>
 
 void loop() { <BR>
   // put your main code here, to run repeatedly: <BR>
-  digitalWrite(LED1, HIGH); // LED_BUILTIN(21번 Pin)에 5V 인가 <BR>
+  digitalWrite(LED1, HIGH); // LED1(21번 Pin)에 5V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
-  digitalWrite(LED1, LOW); // LED_BUILTIN(21번 Pin)에 0V 인가 <BR>
+  digitalWrite(LED1, LOW); // LED1(21번 Pin)에 0V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
-  digitalWrite(LED2, HIGH); // LED_BUILTIN(22번 Pin)에 5V 인가 <BR>
+  digitalWrite(LED2, HIGH); // LED2(22번 Pin)에 5V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
-  digitalWrite(LED2, LOW); // LED_BUILTIN(22번 Pin)에 0V 인가 <BR>
+  digitalWrite(LED2, LOW); // LED2(22번 Pin)에 0V 인가 <BR>
   delay(1000); // 1000ms 대기 (1초) <BR>
 } <BR> <BR>
+
+<H2> 4주차 수업을 위해 알게 된 것 </H2>
+
+<OL START="I">
+<LI> 변수를 작성하고 출력모드나 5V를 인가할 때, 2개 이상의 변수에도 한꺼번에 할 수 있다.
+<LI> ESP32 회로도를 구성할 때 내가 원하는 대로 해도 된다는 것을 알게 되었다.
+</OL>
