@@ -2,3 +2,29 @@
 
 https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968-b04d-f92d22657cb0.mp4
 
+<H2> 간단한 ESP32 회로도 </H2>
+
+
+
+<H2> 두 개의 LED 전등 점멸을 위한 코드 </H2>
+
+int LED1 = 21; // GPIO 21번에 연결된 전등 활성화를 위해 작성한 변수 <BR>
+int LED2 = 22; // GPIO 22번에 연결된 전등 활성화를 위해 작성한 변수 <BR> <BR>
+
+void setup() { <BR>
+  // put your setup code here, to run once: <BR>
+  pinMode(LED1, OUTPUT); // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
+  pinMode(LED2, OUTPUT); LED2을 출력모드로 설정(GPIO22에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
+} <BR> <BR>
+
+void loop() { <BR>
+  // put your main code here, to run repeatedly: <BR>
+  digitalWrite(LED1, HIGH); // LED_BUILTIN(21번 Pin)에 5V 인가 <BR>
+  delay(1000); // 1000ms 대기 (1초) <BR>
+  digitalWrite(LED1, LOW); // LED_BUILTIN(21번 Pin)에 0V 인가 <BR>
+  delay(1000); // 1000ms 대기 (1초) <BR>
+  digitalWrite(LED2, HIGH); // LED_BUILTIN(22번 Pin)에 5V 인가 <BR>
+  delay(1000); // 1000ms 대기 (1초) <BR>
+  digitalWrite(LED2, LOW); // LED_BUILTIN(22번 Pin)에 0V 인가 <BR>
+  delay(1000); // 1000ms 대기 (1초) <BR>
+} <BR> <BR>
