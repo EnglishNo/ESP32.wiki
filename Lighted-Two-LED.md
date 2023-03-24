@@ -6,6 +6,13 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 
 <font size="3"> 준비물 </font>
 <HR width="100">
+<OL>
+<LI> 브레드판 1개
+<LI> ESP32 1개
+<LI> LED 전등 2개
+<LI> 저항 2개
+<LI> 전선 3개
+</OL>
 
 <H2> 간단한 ESP32 회로도 </H2>
 
