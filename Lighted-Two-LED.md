@@ -5,7 +5,7 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 <BR>
 
 <font size="3"> 준비물 </font>
-<HR width="100">
+<HR width="200">
 <OL>
 <LI> 브레드판 1개
 <LI> ESP32 1개
