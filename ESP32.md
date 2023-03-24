@@ -19,6 +19,19 @@
 
 해당 프로그램에 들어간다.
 
+2.
+![2023-03-24 (2)](https://user-images.githubusercontent.com/108172586/227436429-d841045b-72d6-4093-918b-c649db3f9a55.png) <BR>
+
+프로그램에 들어가게 되면 상단 위에서 "File"탭에 있는 "Preferences"창에 들어간다.
+
+3.
+그 후 맨 밑으로 내려가 해당 버튼을 클릭하고, <BR>
+https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json <BR>
+라는 문장을 해당 사진처럼 넣는다.
+![LED _ Arduino IDE 2 0 4 2023-03-24 오후 2_59_40](https://user-images.githubusercontent.com/108172586/227437733-24634055-e22c-4580-a026-4767a9ea6c6d.png)
+
+
+
 
 <H2 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H2>
 
