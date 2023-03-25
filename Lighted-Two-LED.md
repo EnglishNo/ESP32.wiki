@@ -28,7 +28,7 @@ int LED1 = 21; // GPIO 21번에 연결된 전등 활성화를 위해 작성한 �
 int LED2 = 22; // GPIO 22번에 연결된 전등 활성화를 위해 작성한 변수 <BR> <BR>
 
 void setup() { <BR>
-  pinMode(LED1, OUTPUT); // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
+  pinMode(LED1, OUTPUT); <font color="green"> // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정) </font> <BR>
 
   pinMode(LED2, OUTPUT); LED2을 출력모드로 설정(GPIO22에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
 } <BR>
@@ -51,10 +51,18 @@ void loop() { <BR>
 
 https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601-b217-bed11cc200e2.mp4
 
+<H2> 4주차 수업에서 문제 및 해결 과정 </H2>
+
+<UL>
+<LI type="disk"> 회로 구성을 완료하고 코드도 다 완성해서 ESP32에 해당 코드를 USB 케이블를 통해 삽입할려고 했다.
+<LI type="disk"> 그러나 아무리 작동시켜도 불이 켜지지가 않자 교수님한테 질문을 하고 새 부품을 받아 바꿔 끼워도 불이 켜지지가 않았다.
+<LI type="disk"> 그래서 어디선가 잘못된 줄 알았으나, 알고보니 Upload를 누르질 않아서 불이 켜지지가 않는 거였다.
+</UL>
 
 <H2> 4주차 수업을 위해 알게 된 것 </H2>
 
 <OL Type="I">
 <LI> 변수를 작성하고 출력모드나 5V를 인가할 때, 2개 이상의 변수에도 한꺼번에 할 수 있다.
 <LI> ESP32 회로도를 구성할 때 내가 원하는 대로 해도 된다는 것을 알게 되었다.
+<LI> 옴의 법칙에 대한 정보를 얻었다.
 </OL>
