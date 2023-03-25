@@ -17,7 +17,8 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 
 <H2> 간단한 ESP32 회로도 </H2>
 
-![마트 디바이스 회로도2_1679656716173](https://user-images.githubusercontent.com/108172586/227507799-7ead48f5-e0d4-4847-bd65-b1498ebc071b.png) <BR>
+![마트 디바이스 회로도2_1679721571335](https://user-images.githubusercontent.com/108172586/227697966-f0db8991-90f9-48ca-ae94-89664197865a.png) <BR>
+
 
 *저는 ESP32 회로도 시뮬레이션 프로그램을 깔 시 이 수업이 종강되면 잘 쓰지 않을까봐 대신 그림판으로 그림을 그려 회로도를 간단하게 묘사했습니다.
 
