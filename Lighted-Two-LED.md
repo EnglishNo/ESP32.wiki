@@ -28,7 +28,7 @@ int LED1 = 21; // GPIO 21번에 연결된 전등 활성화를 위해 작성한 �
 int LED2 = 22; // GPIO 22번에 연결된 전등 활성화를 위해 작성한 변수 <BR> <BR>
 
 void setup() { <BR>
-  pinMode(LED1, OUTPUT); <font color="#dd66aa"> // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정) </font> <BR>
+  pinMode(LED1, OUTPUT); // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
 
   pinMode(LED2, OUTPUT); LED2을 출력모드로 설정(GPIO22에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
 } <BR>
