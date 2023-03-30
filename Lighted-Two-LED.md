@@ -54,7 +54,7 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 
 <H2> 옴의 법칙, 저항 읽는 법 </H2>
 <H4> 저항을 쓰는 이유 </H4>
-<HR width="100">
+<HR width="120">
 
 
 
