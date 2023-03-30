@@ -65,6 +65,10 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 <H4> 저항 읽는 법 </H4>
 <HR width="89">
 
+![1679974831499](https://user-images.githubusercontent.com/108172586/228761705-57ae65ce-ba3d-42c3-96ef-6ceb919a4bd4.png)
+![1679974834551](https://user-images.githubusercontent.com/108172586/228761714-1bea1b7c-82a7-4205-b41e-8db8ae44dca9.png)
+
+
 <H2> 4주차 수업에서 문제 및 해결 과정 </H2>
 
 <UL>
