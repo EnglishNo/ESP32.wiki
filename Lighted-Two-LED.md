@@ -56,6 +56,7 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 <H4> 옴의 법칙 계산하는 법 </H4>
 <HR width="157">
 
+![1679974936329](https://user-images.githubusercontent.com/108172586/228759633-d43862e6-f075-455a-9a4a-233d22a044fc.png)
 
 
 <H2> 4주차 수업에서 문제 및 해결 과정 </H2>
