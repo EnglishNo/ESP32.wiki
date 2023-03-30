@@ -53,6 +53,11 @@ void loop() { <BR>
 https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601-b217-bed11cc200e2.mp4
 
 <H2> 옴의 법칙, 저항 읽는 법 </H2>
+<H4> 저항을 쓰는 이유 </H4>
+<HR width="100">
+
+
+
 <H4> 옴의 법칙 계산하는 법 </H4>
 <HR width="157">
 
@@ -72,7 +77,11 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 
 예) <BR>
 ![20230330_163040](https://user-images.githubusercontent.com/108172586/228762524-6e6b5f5b-20b6-4b7a-9548-0874b5ecb35d.jpg)
+<BR>
 
+왼쪽부터 순서대로 보면 "빨, 보, 검, 검, 갈"로 보이는 데, 표에 나오는 대로 계산을 해보면... <BR>
+"2 7 0 x1 ±1%" 270 x 1 = 270Ω의 저항이라는 것을 계산해 볼 수 있으며, 오차범위는 ±1%라고 보면 된다. <BR>
+(자세한 내용은 https://blog.naver.com/jamduino/220911262663)
 
 
 <H2> 4주차 수업에서 문제 및 해결 과정 </H2>
