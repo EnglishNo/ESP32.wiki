@@ -63,7 +63,7 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 10 = 5 x A 즉 흐르는 전류의 양은 약 2A이다. <BR>
 
 <H4> 저항 읽는 법 </H4>
-<HR width="100">
+<HR width="80">
 
 <H2> 4주차 수업에서 문제 및 해결 과정 </H2>
 
