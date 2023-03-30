@@ -66,8 +66,7 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 <P> V = 전압(단위-V) / I = 전류(단위-A) / R = 저항(단위-Ω) </P>
 예) 저항이 5Ω인 회로에서 전압 10V가 있을 때, 흐르는 전류의 양은? <BR>
 10 = 5 x A 즉 흐르는 전류의 양은 약 2A이다. <BR>
-(자세한 내용은 https://blog.naver.com/dreamxpeed/222802493062
-
+(자세한 내용은 https://blog.naver.com/dreamxpeed/222802493062 <BR>
 
 <H4> 저항 읽는 법 </H4>
 <HR width="89">
@@ -82,7 +81,7 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 
 왼쪽부터 순서대로 보면 "빨, 보, 검, 검, 갈"로 보이는 데, 표에 나오는 대로 계산을 해보면... <BR>
 "2 7 0 x1 ±1%" 270 x 1 = 270Ω의 저항이라는 것을 계산해 볼 수 있으며, 오차범위는 ±1%라고 보면 된다. <BR>
-(자세한 내용은 https://blog.naver.com/jamduino/220911262663)
+(자세한 내용은 https://blog.naver.com/jamduino/220911262663) <BR>
 
 
 <H2> 4주차 수업에서 문제 및 해결 과정 </H2>
