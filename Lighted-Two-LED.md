@@ -69,7 +69,10 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 ![1679974831499](https://user-images.githubusercontent.com/108172586/228761705-57ae65ce-ba3d-42c3-96ef-6ceb919a4bd4.png)
 ![1679974834551](https://user-images.githubusercontent.com/108172586/228761714-1bea1b7c-82a7-4205-b41e-8db8ae44dca9.png)
 <BR>
-예)
+
+예) <BR>
+![20230330_163040](https://user-images.githubusercontent.com/108172586/228762524-6e6b5f5b-20b6-4b7a-9548-0874b5ecb35d.jpg)
+
 
 
 <H2> 4주차 수업에서 문제 및 해결 과정 </H2>
