@@ -37,7 +37,34 @@ DHT11는 온습도센서로, ESP32를 통해 온도나 습도를 체크할 때 �
 ![20230331_195224](https://user-images.githubusercontent.com/108172586/229102926-a71c7e78-77b2-4ea3-8ba3-f765bd773c19.jpg)
 
 <BR>
-<LI> DHT11를 전선을 통해 브레드 판에서 ESP32하고 연결이 되도록 하는데, DHT11에서 전선 꽂는 곳 위를 보면 GND, DATA, VCC이 있는데, GND는 ESP32의 GND핀이 연결된 줄에, DATA는 VCC는 3.3V핀이 꽂힌 줄에다가 연결한다.(5V핀이 연결된 라인에 꽂다가 수명이 깍이거나 고장날 수도 있으니 3.3V에 꽂은 것이다.) <BR>
+<LI> DHT11를 전선을 통해 브레드 판에서 ESP32하고 연결이 되도록 하는데, DHT11에서 전선 꽂는 곳 위를 보면 GND, DATA, VCC이 있는데, GND는 ESP32의 GND핀이 연결된 줄에, DATA는 FLASH같은 특수한 핀을 제외한 모든 핀(GPIO14, GPIO21 등 근데 이상하게도 GPIO12에 꽂으면 컴파일이 실패함), VCC는 3.3V핀이 꽂힌 줄에다가 연결한다.(5V핀이 연결된 라인에 꽂다가 수명이 깍이거나 고장날 수도 있으니 3.3V에 꽂은 것이다.) <BR>
+
+#include "DHT.h" // DTH.h 라이브러리 추가
+DHT dht(13, DHT11); // DHT 설정 dht(핀, DHT 종류)
+
+void setup() { <BR>
+  Serial.begin(9600); // 함수 괄호 안의 숫자는 시리얼 통신 속도를 의미, 9600(9600bps (비트/초))는 가장 일반적인 값 <BR>
+  dht.begin(); // 센서와 통신하기 전 적절한 대기 시간을 설정하고, 통신 프로토콜을 초기화하는 함수, DHT11와의 통신 초기화하고, 측정을 시작하기 위한 작업을 수행하는 함수 <BR>
+} <BR>
+
+void loop() { <BR>
+  int tem = dht.readTemperature(); // 온도 값 정수형 변수 tem에 저장 <BR>
+  int hum = dht.readHumidity(); // 습도 값 정수형 변수 hum에 저장 <BR>
+  Serial.print(F("Hum: ")); // 문장 "Hum: " 시리얼 모니터(Serial Monitor)에 출력 <BR>
+  Serial.print(hum); // 습도 값 출력 <BR>
+  Serial.print(F(" % ")); // 문장 " % " 시리얼 모니터(Serial Monitor)에 출력 <BR>
+
+  Serial.print(F("Temp: ")); <BR>
+  Serial.print(tem); <BR>
+  Serial.println(F(" *C ")); <BR>
+  delay(1200); <BR>
+} <BR>
+<LI> 위의 코드를 작성해 USB 케이블를 통해 컴퓨터와 연결해 컴파일한다. <BR>
+
+https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13-bfdd-26376975782b.mp4
+
+<BR>
+*<font size="2"> 코드가 성공적으로 작동하는 모습 </font>
 </OL>
 
 <H2> 문제 및 해결과정 </H2>
