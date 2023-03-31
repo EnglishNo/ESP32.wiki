@@ -24,4 +24,4 @@ https://user-images.githubusercontent.com/108172586/229052682-08aa4dd9-2143-4a09
 </UL>
 
 <B> <font size="4"> LCD에 온도와 습도 띄우기에서... </font> </B> <BR>
-<HR width="176">
+<HR width="200">
