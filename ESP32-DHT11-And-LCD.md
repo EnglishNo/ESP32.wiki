@@ -25,3 +25,10 @@ https://user-images.githubusercontent.com/108172586/229052682-08aa4dd9-2143-4a09
 
 <B> <font size="4"> LCD에 온도와 습도 띄우기에서... </font> </B> <BR>
 <HR width="230">
+
+<UL>
+<LI type="disk"> 코드를 동작시킬 때, 오류가 떠서 컴파일이 실패했었음.
+<LI type="disk"> 그래서 코드를 살펴봤을 때, 오타가 난 것을 발견함.
+<LI type="disk"> 그래도 컴파일이 안되자, 다른 코드를 보면서 비교해 봤는데, 온도나 습도를 알려주는 코드는 F()함수 안에 들어가지 않는 것을 발견함.
+<LI type="disk"> F()함수를 제거한 결과, 드디어 정상적으로 작동하기 시작함.
+</UL>
