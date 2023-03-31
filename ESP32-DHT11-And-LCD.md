@@ -13,6 +13,11 @@ https://user-images.githubusercontent.com/108172586/229052682-08aa4dd9-2143-4a09
 <LI type="disk"> LCD 정상적으로 작동하는 지 확인하기
 </UL>
 
+
+<H2> ESP32하고 DHT11 연결하기 </H2>
+<B> <font size="4"> DHT11이란? </font> </B> <BR>
+<HR width="100">
+
 <H2> 문제 및 해결과정 </H2>
 <B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
 <HR width="146">
