@@ -15,7 +15,7 @@ https://user-images.githubusercontent.com/108172586/229052682-08aa4dd9-2143-4a09
 
 <H2> 문제 및 해결과정 </H2>
 <B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
-<HR width="140">
+<HR width="145">
 <UL>
 <LI type="disk"> LCD에 "Hello World!"가 나오질 않았음.
 <LI type="disk"> 이는 다른 LCD에도 나오질 않아서 chat GPT한테 물어봄.
