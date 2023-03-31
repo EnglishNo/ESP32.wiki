@@ -20,7 +20,7 @@ https://user-images.githubusercontent.com/108172586/229052682-08aa4dd9-2143-4a09
 
 ![20230331_194223](https://user-images.githubusercontent.com/108172586/229099363-f6c4a67b-8885-46e3-af4c-e34186ef5aee.jpg)
 <BR>
-*<font size="2"> DHT11의 생김새 </font>
+*<font size="6"> DHT11의 생김새 </font>
 
 <H2> 문제 및 해결과정 </H2>
 <B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
