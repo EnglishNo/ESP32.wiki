@@ -20,7 +20,11 @@ https://user-images.githubusercontent.com/108172586/229052682-08aa4dd9-2143-4a09
 
 ![20230331_194223](https://user-images.githubusercontent.com/108172586/229099363-f6c4a67b-8885-46e3-af4c-e34186ef5aee.jpg)
 <BR>
-*<font size="6"> DHT11의 생김새 </font>
+*<font size="2"> DHT11의 생김새 </font>
+DHT11는 온습도센서로, ESP32를 통해 온도나 습도를 체크할 때 쓰는 센서이다. 참고로 DHT22라고 DHT11보다 성능이 더 좋고, 정확한 온도나 습도 체크가 가능한 센서도 있으나, 우리는 더 값싼 DHT11를 통해 실습한다.
+
+<B> <font size="4"> ESP32하고 DHT11를 연결하는 법 </font> </B> <BR>
+<HR width="125">
 
 <H2> 문제 및 해결과정 </H2>
 <B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
