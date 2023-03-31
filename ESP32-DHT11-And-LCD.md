@@ -64,7 +64,11 @@ void loop() { <BR>
 https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13-bfdd-26376975782b.mp4
 
 <BR>
-*<font size="2"> 코드가 성공적으로 작동하는 모습 </font>
+*<font size="2"> 코드가 성공적으로 작동하는 모습 </font> <BR>
+![2023-03-31](https://user-images.githubusercontent.com/108172586/229113041-93f97f23-f0d4-4f85-b1f8-026eb5b85950.png)
+
+<BR>
+<LI> 코드가 정상적으로 작동하면 Serial Monitor(시리얼 모니터)에 온도하고 습도가 정상적으로 뜬다. <BR>
 </OL>
 
 <H2> 문제 및 해결과정 </H2>
