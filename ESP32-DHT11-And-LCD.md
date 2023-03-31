@@ -4,7 +4,7 @@ https://user-images.githubusercontent.com/108172586/229052682-08aa4dd9-2143-4a09
 
 <BR>
 
-<font size="4"> 해야 할 일 </font>
+<B> <font size="4"> 해야 할 일 </font> </B>
 <UL>
 <LI type="disk"> ESP32 준비
 <LI type="disk"> DHT11하고 ESP32 연결
