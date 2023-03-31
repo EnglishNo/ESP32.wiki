@@ -28,10 +28,10 @@ DHT11는 온습도센서로, ESP32를 통해 온도나 습도를 체크할 때 �
 <HR width="229">
 
 <OL type="i">
-
+![20230331_195035](https://user-images.githubusercontent.com/108172586/229102828-979cb30f-61a2-46df-b253-b602febc13bd.jpg)
 <BR>
 <LI> ESP32하고 DHT11를 준비한다.
-
+![20230331_195224](https://user-images.githubusercontent.com/108172586/229102926-a71c7e78-77b2-4ea3-8ba3-f765bd773c19.jpg)
 <BR>
 <LI> DHT11를 전선을 통해 브레드 판에서 ESP32하고 연결이 되도록 하는데, DHT11에서 전선 꽂는 곳 위를 보면 GND, DATA, VCC이 있는데, GND는 ESP32의 GND핀이 연결된 줄에, DATA는 VCC는 3.3V핀이 꽂힌 줄에다가 연결한다.(5V핀이 연결된 라인에 꽂다가 수명이 깍이거나 고장날 수도 있으니 3.3V에 꽂은 것이다.)
 </OL>
