@@ -1,6 +1,7 @@
 <H2> ESP32를 통해 DHT11를 사용해 LCD에 온도와 습도 측정한 거 띄우기 </H2>
 
 https://user-images.githubusercontent.com/108172586/229052682-08aa4dd9-2143-4a09-b3d2-b3a9d94ce1ca.mp4
+
 <BR>
 
 <font size="4"> 해야 할 일 </font>
