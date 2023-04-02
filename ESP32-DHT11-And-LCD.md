@@ -105,7 +105,7 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 </UL>
 
 <B> <font size="4"> LCD에 온도와 습도 띄우기에서... </font> </B> <BR>
-<HR width="230">
+<HR width="210">
 
 <UL>
 <LI type="disk"> 코드를 동작시킬 때, 오류가 떠서 컴파일이 실패했었음.
