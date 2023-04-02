@@ -99,9 +99,14 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 <HR width="237">
 
 <OL type="i">
+![20230402_105836](https://user-images.githubusercontent.com/108172586/229334620-a5cfd208-130a-4446-8fd3-4ec5bf9fdc8f.jpg)
 
+<BR>
 <LI> ESP32하고 DHT11이 연결된 브레드판하고 LCD를 준비한다.
 
+![20230402_114527](https://user-images.githubusercontent.com/108172586/229334581-e9415e4c-a157-45b1-bb74-d0d392c4b486.jpg)
+
+<BR>
 <LI> LCD를 브레드판에 연결을 하는데, GND는 ESP32의 GND핀하고 연결된 줄에 전선을 통해 꽂고, VCC는 5V핀이 꽂힌 줄에 연결한다.
 <LI> 그 다음에 LCD의 SDA핀하고 SCL핀도 전선을 통해 연결해야 하는데, 주의할 점은 SDA핀은 ESP32의 GPIO21에 꽂고, SCL핀을 GPIO22에 꽂아야 한다. 만약 그렇게 하지 않으면, 나중에 코드가 정상적으로 컴파일 되더라도 LCD에 정상적으로 온도와 습도가 표시되지 않는다.
 
