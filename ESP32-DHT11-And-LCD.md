@@ -42,12 +42,12 @@ DHT11는 온습도센서로, ESP32를 통해 온도나 습도를 체크할 때 �
 #include "DHT.h" // DTH.h 라이브러리 추가
 DHT dht(13, DHT11); // DHT 설정 dht(핀, DHT 종류)
 
+<HR>
 void setup() { <BR>
   Serial.begin(9600); // 함수 괄호 안의 숫자는 시리얼 통신 속도를 의미, 9600(9600bps (비트/초))는 가장 일반적인 값 <BR>
   dht.begin(); // 센서와 통신하기 전 적절한 대기 시간을 설정하고, 통신 프로토콜을 초기화하는 함수, DHT11와의 통신 초기화하고, 측정을 시작하기 위한 작업을 수행하는 함수 <BR>
 } <BR>
 
-<HR>
 void loop() { <BR>
   int tem = dht.readTemperature(); // 온도 값 정수형 변수 tem에 저장 <BR>
   int hum = dht.readHumidity(); // 습도 값 정수형 변수 hum에 저장 <BR>
@@ -74,6 +74,11 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 <LI> 코드가 정상적으로 작동하면 Serial Monitor(시리얼 모니터)에 온도하고 습도가 정상적으로 뜬다. <BR>
 </OL>
 
+
+<H2> ESP32하고 DHT11, LCD를 연결해 LCD에 온도와 습도 띄우기 </H2>
+<B> <font size="4"> LCD이란? </font> </B> <BR>
+<HR width="80">
+
 <H2> 문제 및 해결과정 </H2>
 <B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
 <HR width="146">
@@ -92,4 +97,5 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 <LI type="disk"> 그래서 코드를 살펴봤을 때, 오타가 난 것을 발견함.
 <LI type="disk"> 그래도 컴파일이 안되자, 다른 코드를 보면서 비교해 봤는데, 온도나 습도를 알려주는 코드는 F()함수 안에 들어가지 않는 것을 발견함.
 <LI type="disk"> F()함수를 제거한 결과, 드디어 정상적으로 작동하기 시작함.
+<LI type="disk"> 집에서 LCD하고 DHT11를 다시 연결할 때, 이상하게도 LCD에 온도와 습도가 뜨질 않아 LCD가 또 고장난 게 아닐까 생각 했었는데, LCD의 SDA핀을 GPIO21에 꽂고, SCL핀을 GPIO22에 꽂으면 정상 작동함
 </UL>
