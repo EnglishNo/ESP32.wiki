@@ -92,7 +92,7 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 *(자세한 내용은 https://wikidocs.net/30884)
 
 <B> <font size="4"> LCD에서 온도와 습도 띄우는 과정 </font> </B> <BR>
-<HR width="250">
+<HR width="220">
 
 <H2> 문제 및 해결과정 </H2>
 <B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
@@ -105,7 +105,7 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 </UL>
 
 <B> <font size="4"> LCD에 온도와 습도 띄우기에서... </font> </B> <BR>
-<HR width="210">
+<HR width="230">
 
 <UL>
 <LI type="disk"> 코드를 동작시킬 때, 오류가 떠서 컴파일이 실패했었음.
