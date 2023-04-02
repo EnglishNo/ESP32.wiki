@@ -184,5 +184,5 @@ https://user-images.githubusercontent.com/108172586/229334164-26534e69-1339-46dc
 <LI type="disk"> 그래서 코드를 살펴봤을 때, 오타가 난 것을 발견함.
 <LI type="disk"> 그래도 컴파일이 안되자, 다른 코드를 보면서 비교해 봤는데, 온도나 습도를 알려주는 코드는 F()함수 안에 들어가지 않는 것을 발견함.
 <LI type="disk"> F()함수를 제거한 결과, 드디어 정상적으로 작동하기 시작함.
-<LI type="disk"> 집에서 LCD하고 DHT11를 다시 연결할 때, 이상하게도 LCD에 온도와 습도가 뜨질 않아 LCD가 또 고장난 게 아닐까 생각 했었는데, LCD의 SDA핀을 GPIO21에 꽂고, SCL핀을 GPIO22에 꽂으면 정상 작동함
+<LI type="disk"> 집에서 LCD하고 DHT11를 다시 연결할 때, 이상하게도 LCD에 온도와 습도가 뜨질 않아 LCD가 또 고장난 게 아닐까 생각 했었는데, LCD의 SDA핀을 GPIO21에 꽂고, SCL핀을 GPIO22에 꽂으면 정상 작동함.
 </UL>
