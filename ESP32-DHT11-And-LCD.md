@@ -92,7 +92,8 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 <UL>
 <LI> LCD는 액정 디스플레이 또는 액정 표시장치를 의미하며, 뒷면에 빛을 내는 백라이트를 배치하고 앞면에 액정을 두어 전기신호에 따라 빛을 차단하거나 통과시키는 방식으로 문자나 숫자 등을 표시하는 장치이다. <BR>
 <LI> 아두이누 시뮬레이터에서 제공하는 LCD를 1602 LCD라고 하는데, 가로로 16개, 세로로 2줄을 표현할 수 있는 LCD라는 의미이다. (참고로 우리 수업시간에 사용한 LCD도 가로로 16개 문자, 세로로 2줄 표현할 수 있다.) <BR>
-*(자세한 내용은 https://wikidocs.net/30884) <BR>
+<LI> 자세한 내용은 https://wikidocs.net/30884
+<BR>
 </UL>
 
 <B> <font size="4"> LCD에서 온도와 습도 띄우는 과정 </font> </B> <BR>
@@ -149,6 +150,8 @@ void printValues() { <BR>
 <HR>
 <LI> 위의 코드를 작성해 컴파일한다.
 
+
+https://user-images.githubusercontent.com/108172586/229334164-26534e69-1339-46dc-a66e-496083e4a09d.mp4
 
 <BR>
 *<font size="2"> 코드가 성공적으로 작동하는 모습 </font> <BR>
