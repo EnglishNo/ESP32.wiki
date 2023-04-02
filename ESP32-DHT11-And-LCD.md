@@ -92,11 +92,62 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 *(자세한 내용은 https://wikidocs.net/30884)
 
 <B> <font size="4"> LCD에서 온도와 습도 띄우는 과정 </font> </B> <BR>
-<HR width="235">
+<HR width="237">
 
 <H2> 문제 및 해결과정 </H2>
 <B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
 <HR width="146">
+
+<OL type="i">
+
+<LI> ESP32하고 DHT11이 연결된 브레드판하고 LCD를 준비한다.
+
+<LI> LCD를 브레드판에 연결을 하는데, GND는 ESP32의 GND핀하고 연결된 줄에 전선을 통해 꽂고, VCC는 5V핀이 꽂힌 줄에 연결한다.
+<LI> 그 다음에 LCD의 SDA핀하고 SCL핀도 전선을 통해 연결해야 하는데, 주의할 점은 SDA핀은 ESP32의 GPIO21에 꽂고, SCL핀을 GPIO22에 꽂아야 한다. 만약 그렇게 하지 않으면, 나중에 코드가 정상적으로 컴파일 되더라도 LCD에 정상적으로 온도와 습도가 표시되지 않는다.
+
+![2023-04-02](https://user-images.githubusercontent.com/108172586/229333308-780657b8-2ceb-416c-9f1e-c58ed92e8d23.png)
+<BR>
+<LI> 해당 라이브러리를 설치한다.
+
+<HR>
+#include <DHT.h> // DHT11를 작동시키기 위한 라이브러리
+#include <LiquidCrystal_I2C.h>
+#include <Wire.h>
+unsigned long delayTime;
+
+int col = 16;
+int row = 2;
+LiquidCrystal_I2C lcd(0x27, col, row);
+
+DHT dht(13, DHT11);
+
+void setup() {
+  Serial.begin(9600);
+  lcd.init();
+  lcd.backlight();
+  dht.begin();
+}
+
+void loop() {
+  delay(1000);
+  printValues();
+}
+
+
+void printValues() {
+  lcd.setCursor(0,0);
+  lcd.print(F("Hum: "));
+  lcd.print(dht.readHumidity());
+  lcd.print(F(" %"));
+
+  lcd.setCursor(0,1);
+  lcd.print(F("Temp: "));
+  lcd.print(dht.readTemperature());
+  lcd.print(F(" *C"));
+  delay(2000);
+  lcd.clear();
+}
+<HR>
 
 <UL>
 <LI type="disk"> LCD에 "Hello World!"가 나오질 않았음.
