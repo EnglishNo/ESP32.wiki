@@ -40,6 +40,10 @@ DHT11는 온습도센서로, ESP32를 통해 온도나 습도를 체크할 때 �
 <BR>
 <LI> DHT11를 전선을 통해 브레드 판에서 ESP32하고 연결이 되도록 하는데, DHT11에서 전선 꽂는 곳 위를 보면 GND, DATA, VCC이 있는데, GND는 ESP32의 GND핀이 연결된 줄에, DATA는 FLASH같은 특수한 핀을 제외한 모든 핀(GPIO14, GPIO21 등 근데 이상하게도 GPIO12에 꽂으면 컴파일이 실패함), VCC는 3.3V핀이 꽂힌 줄에다가 연결한다.(5V핀이 연결된 라인에 꽂다가 수명이 깍이거나 고장날 수도 있으니 3.3V에 꽂은 것이다.) <BR>
 
+![2023-04-02 (1)](https://user-images.githubusercontent.com/108172586/229333994-34e08f80-ce79-4cba-835f-db0a204f6a32.png)
+
+<LI> 해당 라이브러리를 설치한다. <BR>
+
 <HR>
 #include "DHT.h" // DTH.h 라이브러리 추가
 DHT dht(13, DHT11); // DHT 설정 dht(핀, DHT 종류)
