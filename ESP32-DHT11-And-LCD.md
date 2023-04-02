@@ -47,6 +47,7 @@ void setup() { <BR>
   dht.begin(); // 센서와 통신하기 전 적절한 대기 시간을 설정하고, 통신 프로토콜을 초기화하는 함수, DHT11와의 통신 초기화하고, 측정을 시작하기 위한 작업을 수행하는 함수 <BR>
 } <BR>
 
+<HR>
 void loop() { <BR>
   int tem = dht.readTemperature(); // 온도 값 정수형 변수 tem에 저장 <BR>
   int hum = dht.readHumidity(); // 습도 값 정수형 변수 hum에 저장 <BR>
@@ -59,6 +60,7 @@ void loop() { <BR>
   Serial.println(F(" *C ")); <BR>
   delay(1200); <BR>
 } <BR>
+<HR>
 <LI> 위의 코드를 작성해 USB 케이블를 통해 컴퓨터와 연결해 컴파일한다. <BR>
 
 https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13-bfdd-26376975782b.mp4
