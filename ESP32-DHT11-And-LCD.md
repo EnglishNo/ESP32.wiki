@@ -77,10 +77,12 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 
 <H2> ESP32하고 DHT11, LCD를 연결해 LCD에 온도와 습도 띄우기 </H2>
 <B> <font size="4"> LCD이란? </font> </B> <BR>
-<HR width="74">
+<HR width="69">
 
-
+![20230402_135315](https://user-images.githubusercontent.com/108172586/229332213-8bbe5bee-17be-463b-95cd-70c698301f77.jpg)
+<BR>
 *<font size="2"> LCD의 생김새 </font>
+<BR>
 
 LCD는 액정 디스플레이 또는 액정 표시장치를 의미하며, 뒷면에 빛을 내는 백라이트를 배치하고 앞면에 액정을 두어 전기신호에 따라 빛을 차단하거나 통과시키는 방식으로 문자나 숫자 등을 표시하는 장치이다. <BR>
 아두이누 시뮬레이터에서 제공하는 LCD를 1602 LCD라고 하는데, 가로로 16개, 세로로 2줄을 표현할 수 있는 LCD라는 의미이다. (참고로 우리 수업시간에 사용한 LCD도 가로로 16개 문자, 세로로 2줄 표현할 수 있다.)
