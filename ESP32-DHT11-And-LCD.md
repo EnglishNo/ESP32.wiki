@@ -92,7 +92,7 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 *(자세한 내용은 https://wikidocs.net/30884)
 
 <B> <font size="4"> LCD에서 온도와 습도 띄우는 과정 </font> </B> <BR>
-<HR width="200">
+<HR width="250">
 
 <H2> 문제 및 해결과정 </H2>
 <B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
