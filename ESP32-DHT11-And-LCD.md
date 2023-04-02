@@ -94,10 +94,6 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 <B> <font size="4"> LCD에서 온도와 습도 띄우는 과정 </font> </B> <BR>
 <HR width="237">
 
-<H2> 문제 및 해결과정 </H2>
-<B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
-<HR width="146">
-
 <OL type="i">
 
 <LI> ESP32하고 DHT11이 연결된 브레드판하고 LCD를 준비한다.
@@ -110,44 +106,54 @@ https://user-images.githubusercontent.com/108172586/229109410-e3d71158-739d-4c13
 <LI> 해당 라이브러리를 설치한다.
 
 <HR>
-#include <DHT.h> // DHT11를 작동시키기 위한 라이브러리
-#include <LiquidCrystal_I2C.h>
-#include <Wire.h>
-unsigned long delayTime;
+#include <DHT.h> // DHT11를 작동시키기 위한 라이브러리 가져오기 <BR>
+#include <LiquidCrystal_I2C.h> // LCD를 연결시키기 위한 라이브러리 가져오기 <BR>
+#include <Wire.h> // I2C(여러 개의 디바이스들이 서로 통신할 수 있도록 하는 통신 프로토콜 중 하나로, I2C는 2개의 선 (SCL, SDA)으로 데이터를 전송) 통신을 사용을 위해 가져올 라이브러리 <BR>
 
-int col = 16;
-int row = 2;
-LiquidCrystal_I2C lcd(0x27, col, row);
+int col = 16; // LCD의 가로의 길이(16개의 문장) <BR>
+int row = 2; // LCD의 세로의 길이(2줄) <BR>
+LiquidCrystal_I2C lcd(0x27, col, row); // 순서대로 LCD의 주소, 가로의 길이, 세로의 길이 - LCD 작동을 위한 코드 <BR>
 
-DHT dht(13, DHT11);
+DHT dht(13, DHT11); // DHT 설정 dht(핀, DHT 종류) <BR>
 
-void setup() {
-  Serial.begin(9600);
-  lcd.init();
-  lcd.backlight();
-  dht.begin();
-}
+void setup() { <BR>
+  Serial.begin(9600); <BR>
+  lcd.init(); // LCD 모듈 초기화 <BR>
+  lcd.backlight(); // 화면 밝기 설정(LCD의 백라이트를 켜줌) <BR>
+  dht.begin(); <BR>
+} <BR>
 
-void loop() {
-  delay(1000);
-  printValues();
-}
+void loop() { <BR>
+  delay(1000); <BR>
+  printValues(); <BR>
+} <BR>
 
+// 온도하고 습도를 LCD에 표시해 줄 함수 <BR>
+void printValues() { <BR>
+  lcd.setCursor(0,0); // LCD의 첫번째 줄에 글씨를 표시하게 해줌 <BR>
+  lcd.print(F("Hum: ")); <BR>
+  lcd.print(dht.readHumidity()); <BR>
+  lcd.print(F(" %")); <BR>
 
-void printValues() {
-  lcd.setCursor(0,0);
-  lcd.print(F("Hum: "));
-  lcd.print(dht.readHumidity());
-  lcd.print(F(" %"));
-
-  lcd.setCursor(0,1);
-  lcd.print(F("Temp: "));
-  lcd.print(dht.readTemperature());
-  lcd.print(F(" *C"));
-  delay(2000);
-  lcd.clear();
-}
+  lcd.setCursor(0,1); // LCD의 두번째 줄에 글씨를 표시하게 해줌 <BR>
+  lcd.print(F("Temp: ")); <BR>
+  lcd.print(dht.readTemperature()); <BR>
+  lcd.print(F(" *C")); <BR>
+  delay(2000); <BR>
+  lcd.clear(); // LCD에 표시된 글자 지워주는 함수 <BR>
+} <BR>
 <HR>
+<LI> 위의 코드를 작성해 컴파일한다.
+
+
+<BR>
+*<font size="2"> 코드가 성공적으로 작동하는 모습 </font> <BR>
+
+<LI> EN버튼을 누르면 이제 LCD에 온도와 습도가 표시된다.
+
+<H2> 문제 및 해결과정 </H2>
+<B> <font size="4"> LCD 작동 실험에서... </font> </B> <BR>
+<HR width="146">
 
 <UL>
 <LI type="disk"> LCD에 "Hello World!"가 나오질 않았음.
