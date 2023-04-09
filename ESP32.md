@@ -1,7 +1,8 @@
 <H2 ALIGN="left"> 아두이누 개발 환경 설치하는 법 </H2>
 
 <OL>
-  <LI> https://www.arduino.cc/en/software 사이트에 접속
+  <LI> https://www.arduino.cc/en/software
+       이 링크를 클릭해 사이트에 들어간다.
 
   <LI> 컴퓨터 OS나 버전에 따라 네모 칸의 문장 클릭
 
