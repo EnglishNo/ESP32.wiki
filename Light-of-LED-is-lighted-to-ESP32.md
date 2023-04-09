@@ -56,3 +56,5 @@ https://user-images.githubusercontent.com/108172586/230762359-0cdac47b-6f8f-4b5e
 
 <H3> 성공적으로 외부의 LED 전등에 불이 켜지는 모습 </H3>
 
+https://user-images.githubusercontent.com/108172586/230762512-fa258fd5-6822-4170-9902-e25681c4db81.mp4
+
