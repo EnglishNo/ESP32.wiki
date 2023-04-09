@@ -57,24 +57,20 @@
         pinMode(LED_BUILTIN, OUTPUT);
     }
 
-    void loop() { <BR>
-        digitalWrite(LED_BUILTIN, HIGH); <BR>
-        delay(1000); <BR>
-        digitalWrite(LED_BUILTIN, LOW); <BR>
+    void loop() {
+        digitalWrite(LED_BUILTIN, HIGH); <BR> // LED 전등이 켜지도록 해주는 함수
+        delay(1000); <BR> // 1초 동안 대기 시켜주는 함수
+        digitalWrite(LED_BUILTIN, LOW); <BR> // LED 전등이 꺼지도록 해주는 함수
         delay(1000); <BR>
     }
 <HR>
--해당 코드를 작성해 컴파일한다면 ESP32 내부의 LED 전등이 점멸할 것이다.
 
 https://user-images.githubusercontent.com/108172586/224247797-78aa3339-2ea3-4d89-9edd-422731ffcd07.mp4
 
-
-
-
+-코드를 성공적으로 작성해 컴파일이 정상적으로 작동하는 모습
 
 https://user-images.githubusercontent.com/108172586/224248205-fec0f049-50dd-48e8-903b-5ad9ca7b584a.mp4
 
-<BR>
+-ESP32 전등이 점멸하는 모습
 
-*처음 써보는 깃허브 글이라 보기 어렵거나 미숙할 수 있으니 양해 부탁드립니다...
 
