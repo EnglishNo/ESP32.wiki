@@ -16,7 +16,7 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 <HR width="200">
 
 <H2> ESP32 회로도 </H2>
-
+<H3> ESP32로 두 개의 LED 전등을 점멸시키기 위한 회로 구성하는 법 </H3>
 <OL>
 
 ![20230409_174641](https://user-images.githubusercontent.com/108172586/230764915-eecaba41-ba60-47de-892d-8478bad134c9.jpg)
@@ -35,9 +35,9 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 
  <LI> 마지막으로 ESP32의 GND 핀이 꽂힌 줄하고 LED 짧은 다리가 꽂힌 줄을 전선을 통해 연결시키면 끝이다.
 
-![마트 디바이스 회로도2_1679721571335](https://user-images.githubusercontent.com/108172586/227697966-f0db8991-90f9-48ca-ae94-89664197865a.png) <BR>
+<H3> 간단하게 묘사한 ESP32 회로도 </H3>
 
--간단하게 묘사한 ESP32 회로도
+![마트 디바이스 회로도2_1679721571335](https://user-images.githubusercontent.com/108172586/227697966-f0db8991-90f9-48ca-ae94-89664197865a.png) <BR>
 
 (참고로 저는 ESP32 회로도 시뮬레이션 프로그램을 깔 시 이 수업이 종강되면 잘 쓰지 않을까봐 대신 그림판으로 그림을 그려 회로도를 간단하게 묘사했습니다.)
 
@@ -72,8 +72,7 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601-b217-bed11cc200e2.mp4
 
 <H2> 옴의 법칙, 저항 읽는 법 </H2>
-<H4> 저항을 쓰는 이유 </H4>
-<HR width="120">
+<H3> 저항을 쓰는 이유 </H3>
 
 <UL>
 <LI> 보다시피 LED 등을 사용할려면 전류를 흘려보내야 한다.
@@ -82,8 +81,7 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 <LI> 이는 다른 전자제품에도 마찬가지이다. 저항을 쓰지 않아 제품이 금방 고장이 나 A/S가 많이 일어나면, 회사에 큰 손해가 날 수도 있다.
 </UL>
 
-<H4> 옴의 법칙 계산하는 법 </H4>
-<HR width="157">
+<H3> 옴의 법칙 계산하는 법 </H3>
 
 ![1679974936329](https://user-images.githubusercontent.com/108172586/228759633-d43862e6-f075-455a-9a4a-233d22a044fc.png)
 <BR>
@@ -92,8 +90,7 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 10 = 5 x A 즉 흐르는 전류의 양은 약 2A이다. <BR>
 (자세한 내용은 https://blog.naver.com/dreamxpeed/222802493062) <BR>
 
-<H4> 저항 읽는 법 </H4>
-<HR width="89">
+<H3> 저항 읽는 법 </H3>
 
 ![1679974831499](https://user-images.githubusercontent.com/108172586/228761705-57ae65ce-ba3d-42c3-96ef-6ceb919a4bd4.png)
 ![1679974834551](https://user-images.githubusercontent.com/108172586/228761714-1bea1b7c-82a7-4205-b41e-8db8ae44dca9.png)
