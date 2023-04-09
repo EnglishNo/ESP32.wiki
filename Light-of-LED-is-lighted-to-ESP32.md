@@ -32,25 +32,22 @@
 
   <LI> 마지막으로 ESP32의 GND 핀이 연결된 줄을 전선을 통해 -극 표시가 있는 줄하고 연결 시키면 끝이다.
 
-![rawingPicture_1679049021962](https://user-images.githubusercontent.com/108172586/225883515-b221d43d-5970-4c15-bd36-afeffa592b9a.png) <BR>
-(쉬운 이해를 위한 전기 회로를 간단하게 표현한 그림이다.)
+<H3> 외부 LED 점멸을 위한 코드 </H3>
+<HR>
 
-<LI> <FONT size="6"> 아두이누 개발 환경 실행 </FONT>
+    int LED_BUILTIN = 22; // GPIO22에 시작하기 때문에 22로 작성 <BR>
 
-int LED_BUILTIN = 22; // GPIO22에 시작하기 때문에 22로 작성 <BR>
+    void setup() {
+        pinMode(LED_BUILTIN, OUTPUT); // LED_BUILTIN을 출력모드로 설정
+    }
 
-void setup() { <BR>
-  pinMode(LED_BUILTIN, OUTPUT); // LED_BUILTIN을 출력모드로 설정 <BR>
-} <BR>
-
-void loop() { <BR>
-  digitalWrite(LED_BUILTIN, HIGH); // LED_BUILTIN(22번 Pin)에 5V 인가 <BR>
-  delay(1000); // 1000ms 대기 (1초) <BR>
-  digitalWrite(LED_BUILTIN , LOW);// LED_BUILTIN(22번 Pin)에 0V 인가 <BR>
-  delay(1000); // 1000ms 대기 (1초) <BR>
-} <BR> <BR>
-이런 식으로 아두이누 개발 환경에서 코드를 작성한다. <BR>
-
+    void loop() {
+        digitalWrite(LED_BUILTIN, HIGH); // LED_BUILTIN(22번 Pin)에 5V 인가
+        delay(1000); // 1000ms 대기 (1초)
+        digitalWrite(LED_BUILTIN , LOW);// LED_BUILTIN(22번 Pin)에 0V 인가
+        delay(1000); // 1000ms 대기 (1초) 
+    }
+<HR>
 
 https://user-images.githubusercontent.com/108172586/225888371-164bf800-f565-483b-9b43-b7c2b8cde34f.mp4
 
