@@ -38,7 +38,8 @@
 
   <LI>마지막으로 ESP32하고 컴퓨터 사이를 USB 케이블을 통해 연결시키면 끝!
 
-  <LI> 근데 만약 연결이 되지 않는다면, https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads#software
+  <LI> 근데 만약 연결이 되지 않는다면, <BR>
+       https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads#software <BR>
        이 사이트에 들어가서 드라이버를 설치하면 될 것이다. (근데 내가 설치한 곳이랑 다른 곳 같아서 안 될 수도..?)
 
 <H2 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H2>
