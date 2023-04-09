@@ -88,7 +88,8 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 <P> V = 전압(단위-V) / I = 전류(단위-A) / R = 저항(단위-Ω) </P>
 예) 저항이 5Ω인 회로에서 전압 10V가 있을 때, 흐르는 전류의 양은? <BR>
 10 = 5 x A 즉 흐르는 전류의 양은 약 2A이다. <BR>
-(자세한 내용은 https://blog.naver.com/dreamxpeed/222802493062) <BR>
+(자세한 내용 - https://blog.naver.com/dreamxpeed/222802493062
+
 
 <H3> 저항 읽는 법 </H3>
 
