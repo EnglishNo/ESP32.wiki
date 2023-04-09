@@ -1,6 +1,16 @@
-<H2 ALIGN="center"> ESP32 핀 맵 </H2>
+<H2> ESP32 핀 맵 및 브레드판 구조 </H2>
+<H3> ESP32 핀 맵 </H3>
 
 ![1679039428677](https://user-images.githubusercontent.com/108172586/227430575-351046fe-38ce-4438-a87f-2983cee9ff75.jpg)
+
+-핀 맵 (회로도 구성할 때 이 사진을 참고하면서 하면 좋다!)
+
+<H3> 브레드판 모습 및 구조 </H3>
+
+![image](https://user-images.githubusercontent.com/108172586/230758872-20837fce-0883-4e6c-bca8-b10994370f03.png)
+
+*주의 - 브레드판에서 회로 연결할 때, 한 부품을 같은 줄에 연결하고 전류를 흘려보낸다면, 고장이 발생할 수도 있다! <BR>
+자세한 내용 - https://binworld.kr/13
 
 
 <H2 ALIGN="center"> ESP32를 이용해 외부 LED전등 키기 </H2>
