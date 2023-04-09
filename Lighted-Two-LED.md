@@ -4,7 +4,7 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 
 <BR>
 
-<font size="3"> 준비물 </font>
+<H3> 준비물 </H3>
 <HR width="200">
 <OL>
 <LI> 브레드판 1개
@@ -15,38 +15,48 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 </OL>
 <HR width="200">
 
-<H2> 간단한 ESP32 회로도 </H2>
+<H2> ESP32 회로도 </H2>
+
+<OL>
+ <LI> 전선 2개를 브레드판에 꽂는다.
+
+ <LI> 그리고 전선 2개가 연결된 줄에 저항을 꽂는다.
+
+ <LI> 그리고 LED도 연결해 짧은 쪽 다리가 -극 표시가 있는 줄에 있도록 한다.
+
+ <LI> 마지막으로 ESP32의 GND 핀이 꽂힌 줄하고 LED 짧은 다리가 꽂힌 줄을 전선을 통해 연결시키면 끝이다.
 
 ![마트 디바이스 회로도2_1679721571335](https://user-images.githubusercontent.com/108172586/227697966-f0db8991-90f9-48ca-ae94-89664197865a.png) <BR>
 
+-간단하게 묘사한 ESP32 회로도
 
-*저는 ESP32 회로도 시뮬레이션 프로그램을 깔 시 이 수업이 종강되면 잘 쓰지 않을까봐 대신 그림판으로 그림을 그려 회로도를 간단하게 묘사했습니다.
+(참고로 저는 ESP32 회로도 시뮬레이션 프로그램을 깔 시 이 수업이 종강되면 잘 쓰지 않을까봐 대신 그림판으로 그림을 그려 회로도를 간단하게 묘사했습니다.)
 
 
 <H2> 두 개의 LED 전등 점멸을 위한 코드 </H2>
 
-int LED1 = 21; // GPIO 21번에 연결된 전등 활성화를 위해 작성한 변수 <BR>
-int LED2 = 22; // GPIO 22번에 연결된 전등 활성화를 위해 작성한 변수 <BR> <BR>
+    int LED1 = 21; // GPIO 21번에 연결된 전등 활성화를 위해 작성한 변수 <BR>
+    int LED2 = 22; // GPIO 22번에 연결된 전등 활성화를 위해 작성한 변수 <BR> <BR>
 
-void setup() { <BR>
-  pinMode(LED1, OUTPUT); // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
+    void setup() {
+        pinMode(LED1, OUTPUT); // LED1을 출력모드로 설정(GPIO21에 꽂힌 전등을 점멸시키기 위한 준비 과정)
 
-  pinMode(LED2, OUTPUT); LED2을 출력모드로 설정(GPIO22에 꽂힌 전등을 점멸시키기 위한 준비 과정) <BR>
-} <BR>
+        pinMode(LED2, OUTPUT); LED2을 출력모드로 설정(GPIO22에 꽂힌 전등을 점멸시키기 위한 준비 과정)
+    }
 
-void loop() { <BR>
-  // ESP32에서 21번 Pin에 꽂힌 LED 전등이 켜졌다가 꺼지게 하도록 하는 코드 <BR>
-  digitalWrite(LED1, HIGH); <BR>
-  delay(1000); <BR>
-  digitalWrite(LED1, LOW); <BR>
-  delay(1000); <BR>
+    void loop() {
+        // ESP32에서 21번 Pin에 꽂힌 LED 전등이 켜졌다가 꺼지게 하도록 하는 코드
+        digitalWrite(LED1, HIGH);
+        delay(1000);
+        digitalWrite(LED1, LOW);
+        delay(1000);
 
-  // ESP32에서 22번 Pin에 꽂힌 LED 전등이 켜졌다가 꺼지게 하도록 하는 코드 <BR>
-  digitalWrite(LED2, HIGH); <BR>
-  delay(1000); <BR>
-  digitalWrite(LED2, LOW); <BR>
-  delay(1000); <BR>
-} <BR>
+        // ESP32에서 22번 Pin에 꽂힌 LED 전등이 켜졌다가 꺼지게 하도록 하는 코드
+        digitalWrite(LED2, HIGH);
+        delay(1000);
+        digitalWrite(LED2, LOW);
+        delay(1000);
+    }
 
 -코드가 성공적으로 작동된 모습 <BR>
 
