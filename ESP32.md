@@ -79,16 +79,16 @@ https://user-images.githubusercontent.com/108172586/224248205-fec0f049-50dd-48e8
 
 <H2> 이번 수업에서 어려웠던 점 및 해결 방식 </H2>
 <UL>
-  <LI> 아두이누 개발 환경 및 다른 과정이 성공적으로 따라했는데도 불구하고, 컴퓨터와 ESP32 연결이 성공적이지 못했던 적이 있었다.
-  <LI> 그래서 드라이버를 설치하고 성공적으로 연결이 되었다.
-  <LI> 그리고 이때는 "digitalWrite()" 함수를 잘 몰랐는데, LED 전등 점멸에 필요하다는 함수이라는 것을 지금은 알고 있다.
+  <LI type="disk"> 아두이누 개발 환경 및 다른 과정이 성공적으로 따라했는데도 불구하고, 컴퓨터와 ESP32 연결이 성공적이지 못했던 적이 있었다.
+  <LI type="disk"> 그래서 드라이버를 설치하고 성공적으로 연결이 되었다.
+  <LI type="disk"> 그리고 이때는 "digitalWrite()" 함수를 잘 몰랐는데, LED 전등 점멸에 필요하다는 함수이라는 것을 지금은 알고 있다.
 </UL>
 
 
 
 <H2> 이번 수업에서 알게 된 점 </H2>
 <UL>
-  <LI> ESP32 내부의 LED 전등을 점멸할려면 핀 번호를 "2"로 설정해야 한다.
-  <LI> "digitalWrite(LED_BUILTIN, HIGH)"는 핀 번호 2번에 전류를 5V 흘려주는 함수이다.
-  <LI> "digitalWrite(LED_BUILTIN, LOW)"는 핀 번호 2번에 흐르는 전류를 0v로, 즉 전류 흐름을 멈추려면 쓰는 함수이다.
+  <LI type="disk"> ESP32 내부의 LED 전등을 점멸할려면 핀 번호를 "2"로 설정해야 한다.
+  <LI type="disk"> "digitalWrite(LED_BUILTIN, HIGH)"는 핀 번호 2번에 전류를 5V 흘려주는 함수이다.
+  <LI type="disk"> "digitalWrite(LED_BUILTIN, LOW)"는 핀 번호 2번에 흐르는 전류를 0v로, 즉 전류 흐름을 멈추려면 쓰는 함수이다.
 </UL>
