@@ -69,3 +69,18 @@ https://user-images.githubusercontent.com/108172586/230756200-12fe5735-01b0-4a85
 ![LCD_Address _ Arduino IDE 2 0 4 2023-04-09 오후 2_37_55](https://user-images.githubusercontent.com/108172586/230756408-726632b9-6b6c-4cf4-a8ce-dd49d885b34e.png)
 
 -LCD와의 연결을 없애고, "EN"버튼을 네 번 눌렸을 때의 출력 모습!
+
+
+<H2> 이번 실습을 통해 어려웠던 점, 그리고 해결방식 </H2>
+<UL>
+  <LI type="disk"> Chat GPT를 통해 코드를 발견했을 때, 처음보는 함수들이 많아 이해하는 데 어려웠다.
+  <LI type="disk"> 그래서 GPT한테 해당 코드에 대해 질문을 하고, 교수님한테도 질문을 하면서 이해를 하고자 했다.
+<UL>
+
+
+
+<H2> 이번 실습을 통해 알게된 점 </H2>
+<UL>
+  <LI type="disk"> while (!Serial);는 통신이 될때까지 기다리는 코드로, 즉 "!Serial"는 통신 상태가 아니라는 점을 의미하는 함수인데 이 함수가 거짓일 때까지 기다리는 코드이다.
+  <LI type="disk"> Wire.beginTransmission(i);는 i한테 연결된 기기의 주소 인수를 주는 함수인데, 여러 번 작동하더라도 i의 값이 증가하면 주소의 값도 변한다.
+<UL>
