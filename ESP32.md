@@ -42,14 +42,13 @@
        https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads#software <BR>
        이 사이트에 들어가서 드라이버를 설치하면 될 것이다. (근데 내가 설치한 곳이랑 다른 곳 같아서 안 될 수도..?)
 
-<H2 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H2>
+<H2 ALIGN="left"> ESP32에 있는 LED 전등 키는 법 </H2>
 
-* 
 ![20230310_160359](https://user-images.githubusercontent.com/108172586/224247087-e2818273-e878-4c95-aa16-9f7155075c3d.jpg)
 
 -ESP32 내부에 내장된 전등이 켜진 모습
 
-<H3 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H3>
+<H3 ALIGN="left"> ESP32에 있는 LED 전등 점멸을 위한 코드 </H3>
 <HR>
 
     int LED_BUILTIN = 2;
