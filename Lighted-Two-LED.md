@@ -91,6 +91,7 @@ https://user-images.githubusercontent.com/108172586/227456501-dc4b3d28-fc00-4601
 (자세한 내용 - https://blog.naver.com/dreamxpeed/222802493062
 
 
+
 <H3> 저항 읽는 법 </H3>
 
 ![1679974831499](https://user-images.githubusercontent.com/108172586/228761705-57ae65ce-ba3d-42c3-96ef-6ceb919a4bd4.png)
