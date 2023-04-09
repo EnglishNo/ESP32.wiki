@@ -18,11 +18,20 @@ https://user-images.githubusercontent.com/108172586/227453088-c9fab39c-d384-4968
 <H2> ESP32 회로도 </H2>
 
 <OL>
+
+![20230409_174641](https://user-images.githubusercontent.com/108172586/230764915-eecaba41-ba60-47de-892d-8478bad134c9.jpg)
+
  <LI> 전선 2개를 브레드판에 꽂는다.
+
+![20230409_180036](https://user-images.githubusercontent.com/108172586/230764926-b9488dfa-2121-4621-b7c7-ddae9eed03ef.jpg)
 
  <LI> 그리고 전선 2개가 연결된 줄에 저항을 꽂는다.
 
+![20230409_180156](https://user-images.githubusercontent.com/108172586/230764936-4ed1d22f-7546-4d21-a6eb-a4ba9ee06d03.jpg)
+
  <LI> 그리고 LED도 연결해 짧은 쪽 다리가 -극 표시가 있는 줄에 있도록 한다.
+
+![20230409_180312](https://user-images.githubusercontent.com/108172586/230764942-11e8d85e-081b-4c61-83f4-a621ceece3ec.jpg)
 
  <LI> 마지막으로 ESP32의 GND 핀이 꽂힌 줄하고 LED 짧은 다리가 꽂힌 줄을 전선을 통해 연결시키면 끝이다.
 
