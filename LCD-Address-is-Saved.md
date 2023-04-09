@@ -5,7 +5,7 @@
 
 <H3> LCD 주소 구할 때 쓰는 코드 </H3>
 <HR>
-     #include <Wire.h> // Wire 라이브러리 포함 <BR>
+        #include <Wire.h> // Wire 라이브러리 포함 <BR>
  
     void setup() { <BR>
         Serial.begin(9600); // Serial 통신 시작 <BR>
