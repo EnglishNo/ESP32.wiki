@@ -68,4 +68,4 @@ https://user-images.githubusercontent.com/108172586/230756200-12fe5735-01b0-4a85
 
 ![LCD_Address _ Arduino IDE 2 0 4 2023-04-09 오후 2_37_55](https://user-images.githubusercontent.com/108172586/230756408-726632b9-6b6c-4cf4-a8ce-dd49d885b34e.png)
 
--LCD와의 연결을 없앴을 때 "EN"버튼을 네 번 눌렸을 때의 출력 모습!
+-LCD와의 연결을 없애고, "EN"버튼을 네 번 눌렸을 때의 출력 모습!
