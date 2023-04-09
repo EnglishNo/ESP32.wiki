@@ -46,25 +46,31 @@
 * 
 ![20230310_160359](https://user-images.githubusercontent.com/108172586/224247087-e2818273-e878-4c95-aa16-9f7155075c3d.jpg)
 
+-ESP32 내부에 내장된 전등이 켜진 모습
+
+<H3 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H3>
+<HR>
+
+    int LED_BUILTIN = 2;
+
+    void setup() {
+        pinMode(LED_BUILTIN, OUTPUT);
+    }
+
+    void loop() { <BR>
+        digitalWrite(LED_BUILTIN, HIGH); <BR>
+        delay(1000); <BR>
+        digitalWrite(LED_BUILTIN, LOW); <BR>
+        delay(1000); <BR>
+    }
+<HR>
+-해당 코드를 작성해 컴파일한다면 ESP32 내부의 LED 전등이 점멸할 것이다.
 
 https://user-images.githubusercontent.com/108172586/224247797-78aa3339-2ea3-4d89-9edd-422731ffcd07.mp4
 
 
 
--ESP32 LED 전등 키는 코드-
 
-int LED_BUILTIN = 2;
-
-void setup() { <BR>
- pinMode(LED_BUILTIN, OUTPUT); <BR>
-}
-
-void loop() { <BR>
- digitalWrite(LED_BUILTIN, HIGH); <BR>
- delay(1000); <BR>
- digitalWrite(LED_BUILTIN, LOW); <BR>
- delay(1000); <BR>
-}
 
 https://user-images.githubusercontent.com/108172586/224248205-fec0f049-50dd-48e8-903b-5ad9ca7b584a.mp4
 
