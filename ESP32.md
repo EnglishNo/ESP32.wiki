@@ -17,27 +17,29 @@
 
 <OL> 
   <LI> 해당 프로그램에 들어간다.
+
 ![2023-03-24](https://user-images.githubusercontent.com/108172586/227435463-6e2178d2-0d48-4abb-8997-b54b62bf0051.png) <BR>
 
   <LI> 프로그램에 들어가게 되면 상단 위에서 "File"탭에 있는 "Preferences"창에 들어간다.
+
 ![2023-03-24 (2)](https://user-images.githubusercontent.com/108172586/227436429-d841045b-72d6-4093-918b-c649db3f9a55.png) <BR>
 
   <LI> 그 후 맨 밑으로 내려가 해당 버튼을 클릭한다.
+
 ![LED _ Arduino IDE 2 0 4 2023-03-24 오후 2_59_31](https://user-images.githubusercontent.com/108172586/227437841-a742a6f7-d234-4110-a645-89811d321a9f.png) <BR>
 
-https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json <BR>
-라는 문장을 해당 사진처럼 넣는다.
+  <LI> 버튼을 클릭할 시 이런 창이 뜨는데, 이 창에 "https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json"을 해당 사진처럼 넣는다.
+
 ![LED _ Arduino IDE 2 0 4 2023-03-24 오후 2_59_40](https://user-images.githubusercontent.com/108172586/227437733-24634055-e22c-4580-a026-4767a9ea6c6d.png)
 
-4.
-![2023-03-24 (4)](https://user-images.githubusercontent.com/108172586/227441224-ef8b643a-2039-452b-bf39-ddc1a641d7be.png) <BR>
+  <LI> 그리고 상단에 있는 "Tools"탭에 마우스를 대 사진 속에 있는 형광펜으로 칠해진 데를 왼쪽에서 오른쪽 순으로 순서대로 마우스를 갖다 대 Board를 설정한다.
 
-그리고 상단에 있는 "Tools"탭에 마우스를 대 사진 속에 있는 형광펜으로 칠해진 데를 왼쪽에서 오른쪽 순으로 순서대로 마우스를 갖다 대 Board를 설정한다.
+![2023-03-24 (4)](https://user-images.githubusercontent.com/108172586/227441224-ef8b643a-2039-452b-bf39-ddc1a641d7be.png)
 
-5.마지막으로 ESP32하고 컴퓨터 사이를 USB 케이블을 통해 연결시키면 끝인데 만약 Port에 변화가 생기지 않는다면, <BR>
+  <LI>마지막으로 ESP32하고 컴퓨터 사이를 USB 케이블을 통해 연결시키면 끝!
 
-이 사이트에 들어가 자신의 버전에 맞는 드라이브를 설치한다. <BR>
-
+  <LI> 근데 만약 연결이 되지 않는다면, https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads#software
+       이 사이트에 들어가서 드라이버를 설치하면 될 것이다. (근데 내가 설치한 곳이랑 다른 곳 같아서 안 될 수도..?)
 
 <H2 ALIGN="left"> ESP-32에 있는 LED 전등 키는 법 </H2>
 
