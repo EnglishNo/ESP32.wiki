@@ -17,7 +17,7 @@
  
         byte count = 0; // 발견된 장치 수를 저장할 변수 count 선언 및 초기화
         for (byte i = 8; i < 120; i++) { // I2C 장치의 주소는 8~119 사이의 값
-            Wire.beginTransmission(i); // i 주소에 대한 I2C 전송 시작, i 변수가 LDC의 주소를 인수로 받음
+            Wire.beginTransmission(i); // i 주소에 대한 I2C 전송 시작, i 변수가 LCD의 주소를 인수로 받음
 
             if (Wire.endTransmission() == 0) { // 전송이 성공하면 (0 반환)
                 Serial.print("Found I2C device at address 0x"); // "Found I2C device at address 0x" 출력
