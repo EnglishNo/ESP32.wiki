@@ -21,9 +21,9 @@ void setup() { <BR>
    if (Wire.endTransmission() == 0) { // 전송이 성공하면 (0 반환) <BR>
     Serial.print("Found I2C device at address 0x"); // "Found I2C device at address 0x" 출력 <BR>
 
-    if (i < 16) { // i가 16보다 작으면 (1자리 수) <BR>
-     Serial.print("0"); // "0" 출력 <BR>
-    } <BR>
+   if (i < 16) { // i가 16보다 작으면 (1자리 수) <BR>
+    Serial.print("0"); // "0" 출력 <BR>
+   } <BR>
 
    Serial.println(i, HEX); // i를 16진수로 출력 <BR>
    count++; // 발견된 장치 수 증가 <BR>
