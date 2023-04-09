@@ -50,3 +50,7 @@
 
 (자세한 내용 - https://makernambo.com/m/82) <BR>
 *주의 - 이 사진에 나오는 핀맵 위치는 저희가 쓰고 있는 ESP32하고 다르므로 ESP32 핀 사용 용도 참고용으로만 봐주시길 바랍니다.
+
+![20230409_142037](https://user-images.githubusercontent.com/108172586/230755898-304dbb5d-c5d2-40b0-9768-2989ba5c02f3.jpg)
+
+(자세한 연결법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD)
