@@ -2,7 +2,6 @@
 
 <OL>
   <LI> https://www.arduino.cc/en/software 이 링크를 통해 사이트에 들어간다.
-
   <LI> 컴퓨터 OS나 버전에 따라 네모 칸의 문장 클릭한다.
 
 ![Software _ Arduino 외 페이지 1개 - 개인 - Microsoft​ Edge 2023-03-17 오전 8_52_41](https://user-images.githubusercontent.com/108172586/225777697-337d44a1-7eec-405f-b095-549d39388288.png)
@@ -16,19 +15,16 @@
 
 <H2 ALIGN="left"> ESP-32이 작동되도록 설정하기 </H2>
 
-1.
+<OL> 
+  <LI> 해당 프로그램에 들어간다.
 ![2023-03-24](https://user-images.githubusercontent.com/108172586/227435463-6e2178d2-0d48-4abb-8997-b54b62bf0051.png) <BR>
 
-해당 프로그램에 들어간다.
-
-2.
+  <LI> 프로그램에 들어가게 되면 상단 위에서 "File"탭에 있는 "Preferences"창에 들어간다.
 ![2023-03-24 (2)](https://user-images.githubusercontent.com/108172586/227436429-d841045b-72d6-4093-918b-c649db3f9a55.png) <BR>
 
-프로그램에 들어가게 되면 상단 위에서 "File"탭에 있는 "Preferences"창에 들어간다.
-
-3.
+  <LI> 그 후 맨 밑으로 내려가 해당 버튼을 클릭한다.
 ![LED _ Arduino IDE 2 0 4 2023-03-24 오후 2_59_31](https://user-images.githubusercontent.com/108172586/227437841-a742a6f7-d234-4110-a645-89811d321a9f.png) <BR>
-그 후 맨 밑으로 내려가 해당 버튼을 클릭하고, <BR>
+
 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json <BR>
 라는 문장을 해당 사진처럼 넣는다.
 ![LED _ Arduino IDE 2 0 4 2023-03-24 오후 2_59_40](https://user-images.githubusercontent.com/108172586/227437733-24634055-e22c-4580-a026-4767a9ea6c6d.png)
