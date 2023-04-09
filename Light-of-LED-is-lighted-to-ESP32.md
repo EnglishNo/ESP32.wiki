@@ -32,7 +32,7 @@
 
   <LI> 마지막으로 ESP32의 GND 핀이 연결된 줄을 전선을 통해 -극 표시가 있는 줄하고 연결 시키면 끝이다.
 
-<H3> 외부 LED 점멸을 위한 코드 </H3>
+<H3> 외부 LED 점멸을 위한 코드 및 컴파일 </H3>
 <HR>
 
     int LED_BUILTIN = 22; // GPIO22에 시작하기 때문에 22로 작성 <BR>
@@ -49,13 +49,10 @@
     }
 <HR>
 
-https://user-images.githubusercontent.com/108172586/225888371-164bf800-f565-483b-9b43-b7c2b8cde34f.mp4
 
-(코드가 성공적으로 작동한 모습)
+https://user-images.githubusercontent.com/108172586/230762359-0cdac47b-6f8f-4b5e-b192-40e9a58949f1.mp4
 
-<LI> <FONT size="6"> 성공적으로 외부의 LED 전등에 불이 켜지는 모습 </FONT> <BR>
+-코드가 성공적으로 작동한 모습
 
-https://user-images.githubusercontent.com/108172586/225889007-869fd71b-9809-4b38-aada-96e89a573a62.mp4
-
-
+<H3> 성공적으로 외부의 LED 전등에 불이 켜지는 모습 </H3>
 
