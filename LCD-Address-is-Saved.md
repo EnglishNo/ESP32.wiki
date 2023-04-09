@@ -64,7 +64,6 @@ https://user-images.githubusercontent.com/108172586/230756200-12fe5735-01b0-4a85
 
 ![LCD_Address _ Arduino IDE 2 0 4 2023-04-09 오후 2_33_37](https://user-images.githubusercontent.com/108172586/230756286-a4fdb047-6e8c-4bf3-b11b-307145b249b3.png)
 
-<BR>
 -ESP32에 있는 "EN"버튼을 두 번 클릭했을 때 문장이 세 번 출력된 모습으로, 여기서 제가 가지고 있는 LCD의 주소는 "0x27"이라는 것을 알 수 있습니다.
 
 ![LCD_Address _ Arduino IDE 2 0 4 2023-04-09 오후 2_37_55](https://user-images.githubusercontent.com/108172586/230756408-726632b9-6b6c-4cf4-a8ce-dd49d885b34e.png)
