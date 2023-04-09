@@ -86,7 +86,7 @@ https://user-images.githubusercontent.com/108172586/224248205-fec0f049-50dd-48e8
 
 
 
-<H2> 이번 수업에서 알게된 점 </H2>
+<H2> 이번 수업에서 알게 된 점 </H2>
 <UL>
   <LI> ESP32 내부의 LED 전등을 점멸할려면 핀 번호를 "2"로 설정해야 한다.
   <LI> "digitalWrite(LED_BUILTIN, HIGH)"는 핀 번호 2번에 전류를 5V 흘려주는 함수이다.
