@@ -48,5 +48,5 @@
 
 ![다운로드](https://user-images.githubusercontent.com/108172586/230755372-77a1e915-6cbe-41fb-9b81-59ddd69ca101.jpeg)
 
-(자세한 내용 - https://makernambo.com/m/82)
+(자세한 내용 - https://makernambo.com/m/82) <BR>
 *주의 - 이 사진에 나오는 핀맵 위치는 저희가 쓰고 있는 ESP32하고 다르므로 ESP32 핀 사용 용도 참고용으로만 봐주시길 바랍니다.
