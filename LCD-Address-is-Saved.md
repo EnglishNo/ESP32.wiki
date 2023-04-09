@@ -27,8 +27,8 @@ void setup() { <BR>
 
       Serial.println(i, HEX); // i를 16진수로 출력 <BR>
       count++; // 발견된 장치 수 증가 <BR>
-    }
-  }
+    } <BR>
+  } <BR>
   if (count == 0) { // 발견된 장치가 없으면 <BR>
     Serial.println("No I2C devices found"); // "No I2C devices found" 출력 <BR>
   } <BR>
