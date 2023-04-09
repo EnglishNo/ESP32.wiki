@@ -58,3 +58,18 @@ https://user-images.githubusercontent.com/108172586/230762359-0cdac47b-6f8f-4b5e
 
 https://user-images.githubusercontent.com/108172586/230762512-fa258fd5-6822-4170-9902-e25681c4db81.mp4
 
+
+
+<H2> 이번 수업에서 어려웠던 점 그리고 해결 방식 </H2>
+<UL>
+ <LI type="disk"> LED를 오랜만에 봐서 어느 쪽 다리가 +극이고 -극인지 까먹었으나, 나중에 긴 쪽이 +극이라는 것을 깨달았습니다.
+ <LI type="disk"> LED를 브레드판에 꽂을 때, 긴 쪽을 어느 방향으로 꽂아야 할지 몰랐으나, 핀에서 전류가 처음으로 흐르는 곳에 +극, GND핀이 꽂힌 줄이 -극에 꽂아야 한다는 것을 알게 되었습니다.
+</UL>
+
+<H2> 이번 수업에서 알게 된 점 </H2>
+<UL>
+ <LI type="disk"> LED 전등에는 두 개의 다리가 있는데, 긴 쪽이 +극, 짧은 쪽이 -극에 꽂아야 한다.
+ <LI type="disk"> 브레드판의 구조에 대해 알게 되었다.
+ <LI type="disk"> "digitalWrite(LED_BUILTIN, HIGH)"이 5V 전류를 흐르게 하는 함수, "digitalWrite(LED_BUILTIN , LOW)"이 0V 즉, 전류가 그만 흐르게 하는 함수임을 알게 되었다.
+ <LI type="disk"> ESP32를 통해 전류가 흐르게 만들 때, GPIO22, GPIO21와 같이 처음으로 전류가 흐르는 곳이 +극, GND이 -극(전류가 도착하는 곳으로 생각하면 될 듯?)이랑 비슷하다.
+</UL>
