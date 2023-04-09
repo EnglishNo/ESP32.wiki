@@ -2,7 +2,7 @@
 
 <OL>
   <LI> 
-https://www.arduino.cc/en/software 사이트에 접속
+       https://www.arduino.cc/en/software 사이트에 접속
 
   <LI>
 
