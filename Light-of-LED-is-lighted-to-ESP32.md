@@ -12,15 +12,13 @@
 *주의 - 브레드판에서 회로 연결할 때, 한 부품을 같은 줄에 연결하고 전류를 흘려보낸다면, 고장이 발생할 수도 있다! <BR>
 (자세한 내용 - https://binworld.kr/13)
 
-<H2 ALIGN="center"> ESP32를 이용해 외부 LED전등 키기 </H2>
+<H2> ESP32를 이용해 외부 LED전등 키기 </H2>
+<H3> ESP32를 사용한 전기회로 세팅 </H3> <BR>
+<OL>
+  <LI> GPIO22 옆에 저항 전선을 꽂는다.
+![20230317_163657](https://user-images.githubusercontent.com/108172586/225884331-e3e753e6-e1ab-46b6-88ab-28b70dba53fb.jpg)
 
-<UL>
-<LI> <FONT size="6"> ESP32를 사용한 전기회로 세팅 </FONT> <BR>
- 
-![20230317_163657](https://user-images.githubusercontent.com/108172586/225884331-e3e753e6-e1ab-46b6-88ab-28b70dba53fb.jpg) <BR>
-1.GPIO22 옆에 저항 전선을 꽂는다.
-
-2.저항 전선 옆 쪽에 LED 전등(+가 아래, -극이 위)을 꽂는다.
+  <LI> 저항 전선 옆 쪽에 LED 전등(+가 아래, -극이 위)을 꽂는다.
 
 3.LED 전등 -쪽(짧은 다리 쪽)옆에 전선을 꽂아 -극 선까지 연결한다.
 
