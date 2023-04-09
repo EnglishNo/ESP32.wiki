@@ -54,3 +54,10 @@
 ![20230409_142037](https://user-images.githubusercontent.com/108172586/230755898-304dbb5d-c5d2-40b0-9768-2989ba5c02f3.jpg)
 
 (자세한 연결법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD)
+
+<H3> 코드 컴파일 </H3>
+
+https://user-images.githubusercontent.com/108172586/230756200-12fe5735-01b0-4a85-a453-c0755a22dbfb.mp4
+
+<BR>
+(성공적으로 코드 컴파일을 끝낸 영상)
