@@ -12,7 +12,7 @@
         Serial.begin(9600); // Serial 통신 시작
         while (!Serial); // Serial 통신 초기화 (Serial 통신이 시작될 때까지 대기)
   
-        Wire.begin(); // I2C 인터페이스 초기화 <BR>
+        Wire.begin(); // I2C 인터페이스 초기화
         Serial.println("Scanning I2C devices..."); // "Scanning I2C devices..." 출력
  
         byte count = 0; // 발견된 장치 수를 저장할 변수 count 선언 및 초기화
@@ -20,27 +20,27 @@
             Wire.beginTransmission(i); // i 주소에 대한 I2C 전송 시작, i 변수가 LDC의 주소를 인수로 받음
 
             if (Wire.endTransmission() == 0) { // 전송이 성공하면 (0 반환)
-                Serial.print("Found I2C device at address 0x"); // "Found I2C device at address 0x" 출력 <BR>
+                Serial.print("Found I2C device at address 0x"); // "Found I2C device at address 0x" 출력
 
-                if (i < 16) { // i가 16보다 작으면 (1자리 수) <BR>
-                    Serial.print("0"); // "0" 출력 <BR>
-                } <BR>
+                if (i < 16) { // i가 16보다 작으면 (1자리 수)
+                    Serial.print("0"); // "0" 출력
+                }
 
-            Serial.println(i, HEX); // i를 16진수로 출력 <BR>
-            count++; // 발견된 장치 수 증가 <BR>
-            } <BR>
-        } <BR>
+            Serial.println(i, HEX); // i를 16진수로 출력
+            count++; // 발견된 장치 수 증가
+            }
+        }
   
-        if (count == 0) { // 발견된 장치가 없으면 <BR>
-            Serial.println("No I2C devices found"); // "No I2C devices found" 출력 <BR>
-        } <BR>
+        if (count == 0) { // 발견된 장치가 없으면
+            Serial.println("No I2C devices found"); // "No I2C devices found" 출력
+        }
   
-        else { // 발견된 장치가 있으면 <BR>
-            Serial.println("done"); // "done" 출력 <BR>
-        } <BR>
-    } <BR>
+        else { // 발견된 장치가 있으면
+            Serial.println("done"); // "done" 출력
+        }
+    }
  
-    void loop() { <BR>
-        // 아무 작업도 하지 않음 <BR>
-    } <BR>
+    void loop() {
+        // 아무 작업도 하지 않음
+    }
 <HR>
