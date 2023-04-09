@@ -1,14 +1,13 @@
 <H2 ALIGN="left"> 아두이누 개발 환경 설치하는 법 </H2>
 
 <OL>
-  <LI> https://www.arduino.cc/en/software
-       이 링크를 클릭해 사이트에 들어간다.
+  <LI> https://www.arduino.cc/en/software 이 링크를 통해 사이트에 들어간다.
 
-  <LI> 컴퓨터 OS나 버전에 따라 네모 칸의 문장 클릭
+  <LI> 컴퓨터 OS나 버전에 따라 네모 칸의 문장 클릭한다.
 
 ![Software _ Arduino 외 페이지 1개 - 개인 - Microsoft​ Edge 2023-03-17 오전 8_52_41](https://user-images.githubusercontent.com/108172586/225777697-337d44a1-7eec-405f-b095-549d39388288.png)
 
-  <LI> 그러면 이 페이지가 뜨는데, 이때 밑줄 친 것만 클릭
+  <LI> 그러면 이 페이지가 뜨는데, 이때 밑줄 친 것만 클릭한다.
 
 ![Support the Arduino IDE _ Arduino 외 페이지 1개 - 개인 - Microsoft​ Edge 2023-03-17 오전 8_54_34](https://user-images.githubusercontent.com/108172586/225777761-be9335ff-99bf-4ff5-8f4e-ac7ba44372e3.png)
 
