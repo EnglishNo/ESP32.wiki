@@ -13,13 +13,22 @@
 (자세한 내용 - https://binworld.kr/13)
 
 <H2> ESP32를 이용해 외부 LED전등 키기 </H2>
-<H3> ESP32를 사용한 전기회로 세팅 </H3> <BR>
+<H3> ESP32를 사용한 전기회로 세팅 </H3>
 <OL>
+
+![20230409_160049](https://user-images.githubusercontent.com/108172586/230761853-f4ccb597-2eda-459a-9731-5d74cb92c4d4.jpg)
+
   <LI> GPIO22 옆에 저항 전선을 꽂는다. (전류가 흐르는 곳이라면 아무 데나 상관없음!)
+
+![20230409_160246](https://user-images.githubusercontent.com/108172586/230761859-cde50095-2fee-42ac-85aa-e0a7ab688edf.jpg)
 
   <LI> 저항 전선 옆 쪽에 LED 전등을 꽂는다. (이 때, LED 두 다리 중 긴 쪽이 +극을 향해 꽂아야 하는데, 저항과 같은 줄에 긴 다리를 꽂아야 한다.)
 
+![20230409_160659](https://user-images.githubusercontent.com/108172586/230761878-ff7d5242-343b-4406-b03c-ac435c53eda5.jpg)
+
   <LI> 그리고 LED 짧은 다리가 꽂혀 있는 줄하고 -극 표시가 있는 줄을 전선 한 개로 연결한다.
+
+![20230409_160903](https://user-images.githubusercontent.com/108172586/230761883-c76263a4-3fa6-401f-bb12-d86dfc1006f7.jpg)
 
   <LI> 마지막으로 ESP32의 GND 핀이 연결된 줄을 전선을 통해 -극 표시가 있는 줄하고 연결 시키면 끝이다.
 
