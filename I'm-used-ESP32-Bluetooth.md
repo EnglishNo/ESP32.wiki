@@ -9,8 +9,7 @@
   <LI> ESP32하고 DHT11를 준비한다.
 
 
-  <LI> 그리고 이 두 개를 연결하면 끝! (자세한 연결 방법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD
-
+  <LI> 그리고 이 두 개를 연결하면 끝! (자세한 연결 방법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD)
 
 </OL>
 
@@ -43,7 +42,7 @@
         float humidity = dht.readHumidity();
 
         // 값이 올바르게 읽혔는지 확인
-        if (isnan(temperature) || isnan(humidity)) { // isnan()함수는 괄호 안에 있는 변수 NAN(Not A Number), 즉 정상적으로 숫자를 받아들었는 지 확인하는 함수.
+        if (isnan(temperature) || isnan(humidity)) { // isnan()함수는 괄호 안에 있는 변수 NAN(Not A Number), 즉 정상적으로 숫자를 받아들었는지 확인하는 함수.
             Serial.println("Failed to read from DHT sensor!");
             return;
         }
