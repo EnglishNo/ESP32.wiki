@@ -9,10 +9,11 @@
   <LI> ESP32하고 DHT11를 준비한다.
 
 
-  <LI> 그리고 이 두 개를 연결하는데, 
-https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD
+  <LI> 그리고 이 두 개를 연결하면, 회로 준비는 끝!
 
 </OL>
+(자세한 연결 방법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD
+)
 
 <H3> ESP32 블루투스를 이용하는 방식 </H3>
 
