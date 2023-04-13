@@ -5,6 +5,7 @@
 <H2> ESP32 블루투스를 이용하는 방식 </H2>
 
 <H3> 코드 작성 </H3>
+<HR>
 
     #include <BluetoothSerial.h>
     #include <DHT.h>
@@ -51,3 +52,4 @@
         SerialBT.print(humidity);
         SerialBT.println("% ");
     }
+<HR>
