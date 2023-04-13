@@ -5,12 +5,13 @@
 <H3> ESP32, DHT11 준비 및 연결 </H3>
 <OL>
 
+![20230413_154059](https://user-images.githubusercontent.com/108172586/231676767-fa98aae1-8ab9-402c-b5fb-c8502b03c129.jpg)
 
   <LI> ESP32하고 DHT11를 준비한다.
 
+![20230413_154227](https://user-images.githubusercontent.com/108172586/231676797-00e40477-d658-4b8d-b3a0-8a0605c2684c.jpg)
 
   <LI> 그리고 이 두 개를 연결하면 끝! (자세한 연결 방법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD)
-
 </OL>
 
 <H3> ESP32 블루투스를 이용하는 방식 </H3>
