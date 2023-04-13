@@ -11,7 +11,7 @@
 
 ![20230413_154227](https://user-images.githubusercontent.com/108172586/231676797-00e40477-d658-4b8d-b3a0-8a0605c2684c.jpg)
 
-  <LI> 그리고 이 두 개를 연결하면 끝! (자세한 연결 방법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD)
+  <LI> 그리고 이 두 개를 연결하면 끝! <BR> (자세한 연결 방법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD)
 </OL>
 
 <H3> ESP32 블루투스를 이용하는 방식 </H3>
