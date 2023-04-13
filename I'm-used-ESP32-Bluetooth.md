@@ -61,11 +61,19 @@ https://user-images.githubusercontent.com/108172586/231670787-341ad45b-2306-454c
 <H4> "블루투스 시리얼 터미널" 설치 및 스마트폰하고 ESP32 연결하는 법 </H4>
 <OL>
 
+![Screenshot_20230413_152313_Google Play Store](https://user-images.githubusercontent.com/108172586/231674380-eac00918-76f1-4296-aff7-1909a8c81d62.jpg)
+
   <LI> 구글 "play 스토어" 앱에 들어가서 해당 앱을 설치한다.
 
-  <LI> 스마트폰의 블루투스 창에 들어가서 해당 기기를 등록한다.
+![Screenshot_20230413_152527_Settings](https://user-images.githubusercontent.com/108172586/231674453-269ab347-ab56-4e63-9534-d910590f481c.jpg)
+
+  <LI> 스마트폰의 블루투스 창에 들어가서 해당 기기를 등록한다. (만약 정상적으로 컴파일이 되면, 정상적으로 ESP32라고 뜰 것이다.)
+
+![20230413_153216](https://user-images.githubusercontent.com/108172586/231674680-79600451-4f97-494f-acdd-da6425d191f5.jpg)
 
   <LI> 등록한 다음, 아까 깔았던 "블루투스 시리얼 터미널" 앱에 들어가 순서대로 버튼을 누른다.
+
+![Screenshot_20230413_153259_Serial Bluetooth Terminal](https://user-images.githubusercontent.com/108172586/231674715-bbd91db7-d410-492e-90dc-d588d79c22da.jpg)
 
   <LI> 그러면 여기에 들어가지는데... 여기에서 "ESP32"을 클릭하면 끝!
 </OL>
