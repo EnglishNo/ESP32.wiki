@@ -2,9 +2,9 @@
 
 ![Screenshot_20230413_145853_Serial Bluetooth Terminal](https://user-images.githubusercontent.com/108172586/231667534-859b4f1f-c9a5-463c-8dca-57ad44852f7b.jpg)
 
-<H2> ESP32 블루투스를 이용하는 방식 </H2>
+<H3> ESP32 블루투스를 이용하는 방식 </H3>
 
-<H3> 코드 작성 </H3>
+<H4> 코드 작성 </H4>
 <HR>
 
     #include <BluetoothSerial.h>
