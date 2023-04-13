@@ -9,7 +9,8 @@
   <LI> ESP32하고 DHT11를 준비한다.
 
 
-  <LI> 그리고 이 두 개를 연결하는데, 에서 자세한 연결 방법을 볼 수 있다!
+  <LI> 그리고 이 두 개를 연결하는데, https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD
+에서 자세한 연결 방법을 볼 수 있다!
 </OL>
 
 <H3> ESP32 블루투스를 이용하는 방식 </H3>
