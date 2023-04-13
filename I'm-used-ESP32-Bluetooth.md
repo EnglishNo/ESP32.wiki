@@ -9,7 +9,8 @@
   <LI> ESP32하고 DHT11를 준비한다.
 
 
-  <LI> 그리고 이 두 개를 연결하면 끝! (자세한 연결 방법 - https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD)
+  <LI> 그리고 이 두 개를 연결하면 끝! (자세한 연결 방법 -https://github.com/EnglishNo/ESP32/wiki/ESP32-DHT11-And-LCD
+
 
 </OL>
 
