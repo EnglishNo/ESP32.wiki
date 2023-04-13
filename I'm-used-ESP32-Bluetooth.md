@@ -2,6 +2,16 @@
 
 ![Screenshot_20230413_145853_Serial Bluetooth Terminal](https://user-images.githubusercontent.com/108172586/231667534-859b4f1f-c9a5-463c-8dca-57ad44852f7b.jpg)
 
+<H3> ESP32, DHT11 준비 및 연결 </H3>
+<OL>
+
+
+  <LI> ESP32하고 DHT11를 준비한다.
+
+
+  <LI> 그리고 이 두 개를 연결하는데, 에서 자세한 연결 방법을 볼 수 있다!
+</OL>
+
 <H3> ESP32 블루투스를 이용하는 방식 </H3>
 
 <H4> 코드 작성 </H4>
@@ -77,3 +87,7 @@ https://user-images.githubusercontent.com/108172586/231670787-341ad45b-2306-454c
 
   <LI> 그러면 여기에 들어가지는데... 여기에서 "ESP32"을 클릭하면 끝!
 </OL>
+
+
+
+(온도와 습도가 정상적으로 출력하는 모습)
