@@ -90,6 +90,6 @@ https://user-images.githubusercontent.com/108172586/231670787-341ad45b-2306-454c
   <LI> 그러면 여기에 들어가지는데... 여기에서 "ESP32"을 클릭하면 끝!
 </OL>
 
-
+![Screenshot_20230413_153523_Serial Bluetooth Terminal](https://user-images.githubusercontent.com/108172586/231677035-de580f43-e8cf-43bb-b24a-0dcbd85c7f09.jpg)
 
 (온도와 습도가 정상적으로 출력하는 모습)
