@@ -53,3 +53,7 @@
         SerialBT.println("% ");
     }
 <HR>
+
+https://user-images.githubusercontent.com/108172586/231670787-341ad45b-2306-454c-8576-c500e70007b0.mp4
+
+(정상적으로 컴파일이 된 모습)
