@@ -60,6 +60,10 @@ https://user-images.githubusercontent.com/108172586/232290793-cca8fe42-5f0f-4644
 
 -위의 앱을 까셨으면, 위의 출처에 들어가셔서 참고하면서 연결하면 됩니다!
 
+![Screenshot_20230416_182747_Serial Bluetooth Terminal](https://user-images.githubusercontent.com/108172586/232291971-d443e44a-1964-4140-8769-4858a9c26583.jpg)
+
+
+
 
 <H2> 이번 실습에서 어려웠던 점 및 해결 과정 </H2>
 <UL>
