@@ -44,8 +44,8 @@ https://user-images.githubusercontent.com/108172586/232290793-cca8fe42-5f0f-4644
 <H3> LED 회로 설계 </H3>
 
 (자세한 설계 - https://github.com/EnglishNo/ESP32/wiki/Light-of-LED-is-lighted-to-ESP32 <BR>
-혹은 https://github.com/EnglishNo/ESP32/wiki/Lighted-Two-LED
-
+혹은 https://github.com/EnglishNo/ESP32/wiki/Lighted-Two-LED)
+<P> 저는 GPIO 22에서 시작하기 위해 이런 식으로 회로도를 구성했으니, 하고 싶은 핀을 결정해 위의 출처를 참고하면서 회로도를 구성하시면 됩니다. </P>
 
 
 <H2> 이번 실습에서 어려웠던 점 및 해결 과정 </H2>
