@@ -53,7 +53,9 @@ https://user-images.githubusercontent.com/108172586/232290793-cca8fe42-5f0f-4644
 
 <H3> 블루투스 시리얼 터미널 앱 준비 </H3>
 
+![Screenshot_20230413_152313_Google Play Store](https://user-images.githubusercontent.com/108172586/232291624-ae4a2de6-67be-41e4-b6a7-6e79d40735cc.jpg)
 
+(자세한 내용 - 
 
 <H2> 이번 실습에서 어려웠던 점 및 해결 과정 </H2>
 <UL>
