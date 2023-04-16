@@ -44,7 +44,7 @@ https://user-images.githubusercontent.com/108172586/232290793-cca8fe42-5f0f-4644
 <H3> LED 회로 설계 </H3>
 
 (자세한 설계 - https://github.com/EnglishNo/ESP32/wiki/Light-of-LED-is-lighted-to-ESP32
-
+혹은 
 
 
 <H2> 이번 실습에서 어려웠던 점 및 해결 과정 </H2>
