@@ -49,19 +49,22 @@ https://user-images.githubusercontent.com/108172586/232290793-cca8fe42-5f0f-4644
 
 (자세한 설계 - https://github.com/EnglishNo/ESP32/wiki/Light-of-LED-is-lighted-to-ESP32 <BR>
 혹은 https://github.com/EnglishNo/ESP32/wiki/Lighted-Two-LED)
-<P> 저는 GPIO 22에서 시작하기 위해 이런 식으로 회로도를 구성했으니, 하고 싶은 핀을 결정해 위의 출처를 참고하면서 회로도를 구성하시면 됩니다. </P>
+<P> -저는 GPIO 22에서 시작하기 위해 이런 식으로 회로도를 구성했으니, 하고 싶은 핀을 결정해 위의 출처를 참고하면서 회로도를 구성하시면 됩니다. </P>
 
 <H3> 블루투스 시리얼 터미널 앱 준비 </H3>
 
 ![Screenshot_20230413_152313_Google Play Store](https://user-images.githubusercontent.com/108172586/232291624-ae4a2de6-67be-41e4-b6a7-6e79d40735cc.jpg)
 
-(자세한 내용 - https://github.com/EnglishNo/ESP32/wiki/I'm-used-ESP32-Bluetooth#-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EC%8B%9C%EB%A6%AC%EC%96%BC-%ED%84%B0%EB%AF%B8%EB%84%90-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%ED%95%98%EA%B3%A0-esp32-%EC%97%B0%EA%B2%B0%ED%95%98%EB%8A%94-%EB%B2%95-
+(자세한 내용 - https://github.com/EnglishNo/ESP32/wiki/I'm-used-ESP32-Bluetooth#-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EC%8B%9C%EB%A6%AC%EC%96%BC-%ED%84%B0%EB%AF%B8%EB%84%90-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%ED%95%98%EA%B3%A0-esp32-%EC%97%B0%EA%B2%B0%ED%95%98%EB%8A%94-%EB%B2%95-)
+
+
+-위의 앱을 까셨으면, 위의 출처에 들어가셔서 참고하면서 연결하면 됩니다!
 
 
 <H2> 이번 실습에서 어려웠던 점 및 해결 과정 </H2>
 <UL>
-  <LI> 처음에 Chat GPT를 통해 코드를 물어볼 때, 처음 봤던 라이브러리나 함수들이 있어 어려울 줄 알았지만, 저번 실습에서 써던 라이브러리 <BluetoothSerial.h>로도 할 수 있다고 해 <BluetoothSerial.h> 라이브러리를 이용해 코드를 작성했다.
-  <LI> 근데 컴파일할려고 하면 인식 안되는 함수(오타), 실수로 넣어진 단어, ';' 미 작성, 코드 작성 실수 등으로 인 컴파일이 실패했으나, 순서대로 해결하니 나중에 컴파일이 되었다.
-  <LI> 컴파일이 완료되고, 블루투스 시리얼 터미널하고 ESP32를 연결하고자 했으나, 연결이 실패했다고 해, "Serial.print()" 함수를 추가하고, 시리얼 모니터를 킬 때 그나마 작동되었다.
-  <LI> <BluetoothSerial.h> 라이브러리의 "available()" 함수를 이용해 통신 실패하고 완료를 성공할려고 했으나, 같은 값이 여러 번 출력되고, 자꾸 원하는 결과가 나오지 않아 "available()" 함수를 제거했다. 그리고 정상적으로 LED 불이 켜졌다.
+  <LI type="disk"> 처음에 Chat GPT를 통해 코드를 물어볼 때, 처음 봤던 라이브러리나 함수들이 있어 어려울 줄 알았지만, 저번 실습에서 써던 라이브러리 <BluetoothSerial.h>로도 할 수 있다고 해 <BluetoothSerial.h> 라이브러리를 이용해 코드를 작성했다.
+  <LI type="disk"> 근데 컴파일할려고 하면 인식 안되는 함수(오타), 실수로 넣어진 단어, ';' 미 작성, 코드 작성 실수 등으로 인 컴파일이 실패했으나, 순서대로 해결하니 나중에 컴파일이 되었다.
+  <LI type="disk"> 컴파일이 완료되고, 블루투스 시리얼 터미널하고 ESP32를 연결하고자 했으나, 연결이 실패했다고 해, "Serial.print()" 함수를 추가하고, 시리얼 모니터를 킬 때 그나마 작동되었다.
+  <LI type="disk"> <BluetoothSerial.h> 라이브러리의 "available()" 함수를 이용해 통신 실패하고 완료를 성공할려고 했으나, 같은 값이 여러 번 출력되고, 자꾸 원하는 결과가 나오지 않아 "available()" 함수를 제거했다. 그리고 정상적으로 LED 불이 켜졌다.
 </UL>
