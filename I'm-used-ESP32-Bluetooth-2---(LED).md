@@ -55,7 +55,8 @@ https://user-images.githubusercontent.com/108172586/232290793-cca8fe42-5f0f-4644
 
 ![Screenshot_20230413_152313_Google Play Store](https://user-images.githubusercontent.com/108172586/232291624-ae4a2de6-67be-41e4-b6a7-6e79d40735cc.jpg)
 
-(자세한 내용 - 
+(자세한 내용 - https://github.com/EnglishNo/ESP32/wiki/I'm-used-ESP32-Bluetooth#-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EC%8B%9C%EB%A6%AC%EC%96%BC-%ED%84%B0%EB%AF%B8%EB%84%90-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%ED%95%98%EA%B3%A0-esp32-%EC%97%B0%EA%B2%B0%ED%95%98%EB%8A%94-%EB%B2%95-
+
 
 <H2> 이번 실습에서 어려웠던 점 및 해결 과정 </H2>
 <UL>
