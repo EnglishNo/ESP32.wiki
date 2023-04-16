@@ -57,13 +57,19 @@ https://user-images.githubusercontent.com/108172586/232290793-cca8fe42-5f0f-4644
 
 (자세한 내용 - https://github.com/EnglishNo/ESP32/wiki/I'm-used-ESP32-Bluetooth#-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EC%8B%9C%EB%A6%AC%EC%96%BC-%ED%84%B0%EB%AF%B8%EB%84%90-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%ED%95%98%EA%B3%A0-esp32-%EC%97%B0%EA%B2%B0%ED%95%98%EB%8A%94-%EB%B2%95-)
 
-
--위의 앱을 까셨으면, 위의 출처에 들어가셔서 참고하면서 연결하면 됩니다!
+<P> -위의 앱을 까셨으면, 위의 출처에 들어가셔서 참고하면서 연결하면 됩니다! </P>
 
 ![Screenshot_20230416_182747_Serial Bluetooth Terminal](https://user-images.githubusercontent.com/108172586/232291971-d443e44a-1964-4140-8769-4858a9c26583.jpg)
 
+<P> -이제 블루투스 시리얼 터미널 앱 하단에서 'o', 'O', '0'를 입력하면 LED에 불이 켜질 겁니다! 'x'를 입력하면 그 반대로 불이 꺼지게 되고요! </P>
 
 
+<H2> 이번 실습에서 새로 알게 된 점 </H2>
+<UL>
+  <LI type="disk"> <BluetoothSerial.h> 라이브러리의 "read()" 함수는 입력한 값을 읽어오는 함수로, 만약 블루투스 시리얼 앱에서 'o'를 입력하면, 'o'를 넣고자 하는 변수가 있다면, 거기에 그대로 'o' 문자가 넣어진다.
+  <LI type="disk"> <BluetoothSerial.h> 라이브러리의 "available()" 함수는 시리얼 포트로부터 읽을 수 있는 바이트 수를 반환하며, 시리얼 포트로부터 데이터가 수신되었는지 확인할 수 있다고 한다.
+  <LI type="disk"> "(BluetoothSerial 라이브러리로 만든 객체 이름).begin()"에서 괄호 안에서 문장을 넣으면, 괄호 안의 문장으로 블루투스 모듈의 이름이 정해진다.
+</UL>
 
 <H2> 이번 실습에서 어려웠던 점 및 해결 과정 </H2>
 <UL>
